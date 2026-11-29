@@ -18,5 +18,3 @@ export const clawdPose = (timeMs: number) => {
     lift, wag, stride, walking,
   };
 };
-
-export type ClawdPose = ReturnType<typeof clawdPose>;

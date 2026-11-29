@@ -1,0 +1,12 @@
+{
+  "id": "p01-a06-http-101",
+  "part": 1,
+  "order": 6,
+  "title": "Сервер ответил 200 OK. Почему WebSocket не открылся?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 43500,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

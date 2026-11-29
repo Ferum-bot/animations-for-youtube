@@ -1,0 +1,12 @@
+{
+  "id": "p01-a10-waf-visibility",
+  "part": 1,
+  "order": 10,
+  "title": "Что WAF видит после открытия WebSocket?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 29133,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

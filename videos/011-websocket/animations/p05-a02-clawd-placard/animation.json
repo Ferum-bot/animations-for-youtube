@@ -1,0 +1,14 @@
+{
+  "id": "p05-a02-clawd-placard",
+  "part": 5,
+  "order": 2,
+  "title": "Clawd с табличкой «ПАМАГИТЕ»",
+  "kind": "3d",
+  "designSystem": "v2",
+  "durationMs": 12060,
+  "studioFolder": "P-05-Summary",
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

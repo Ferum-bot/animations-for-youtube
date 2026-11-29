@@ -315,6 +315,42 @@ import Animation308P04A07WebsocketStream from '../../../../videos/011-websocket/
 import Animation309P04A08LibraryBuffers from '../../../../videos/011-websocket/animations/p04-a08-library-buffers/Composition';
 import Animation310P04A09IncidentReports from '../../../../videos/011-websocket/animations/p04-a09-incident-reports/Composition';
 import Animation311P05A00ChapterSummary from '../../../../videos/011-websocket/animations/p05-a00-chapter-summary/Composition';
+import Animation312P05A01Vulnerabilities from '../../../../videos/011-websocket/animations/p05-a01-vulnerabilities/Composition';
+import Animation313P05A02ClawdPlacard from '../../../../videos/011-websocket/animations/p05-a02-clawd-placard/Composition';
+import Animation314P01A01SlackDeployTiktok from '../../../../videos/011-websocket/tictok/p01-a01-slack-deploy-tiktok/Composition';
+import Animation315P01A02SixtySecondsTiktok from '../../../../videos/011-websocket/tictok/p01-a02-sixty-seconds-tiktok/Composition';
+import Animation316P01A03PhoenixBenchmarkTiktok from '../../../../videos/011-websocket/tictok/p01-a03-phoenix-benchmark-tiktok/Composition';
+import Animation317P01A04ChatRevocationTiktok from '../../../../videos/011-websocket/tictok/p01-a04-chat-revocation-tiktok/Composition';
+import Animation318P01A05SlowReaderTiktok from '../../../../videos/011-websocket/tictok/p01-a05-slow-reader-tiktok/Composition';
+import Animation319P01A06Http101Tiktok from '../../../../videos/011-websocket/tictok/p01-a06-http-101-tiktok/Composition';
+import Animation320P01A07SafeDeployTiktok from '../../../../videos/011-websocket/tictok/p01-a07-safe-deploy-tiktok/Composition';
+import Animation321P01A08NetworkPathTiktok from '../../../../videos/011-websocket/tictok/p01-a08-network-path-tiktok/Composition';
+import Animation322P01A09L4BalancerTiktok from '../../../../videos/011-websocket/tictok/p01-a09-l4-balancer-tiktok/Composition';
+import Animation323P01A10WafVisibilityTiktok from '../../../../videos/011-websocket/tictok/p01-a10-waf-visibility-tiktok/Composition';
+import Animation324P01A11BrowserTokenTiktok from '../../../../videos/011-websocket/tictok/p01-a11-browser-token-tiktok/Composition';
+import Animation325P01A12IdleFootprintTiktok from '../../../../videos/011-websocket/tictok/p01-a12-idle-footprint-tiktok/Composition';
+import Animation326P01A13JettyHeapTiktok from '../../../../videos/011-websocket/tictok/p01-a13-jetty-heap-tiktok/Composition';
+import Animation327P01A14CentrifugoRssTiktok from '../../../../videos/011-websocket/tictok/p01-a14-centrifugo-rss-tiktok/Composition';
+import Animation328P01A15BrowserSendTiktok from '../../../../videos/011-websocket/tictok/p01-a15-browser-send-tiktok/Composition';
+import Animation329P01A16LibraryQueuesTiktok from '../../../../videos/011-websocket/tictok/p01-a16-library-queues-tiktok/Composition';
+import Animation330P01A17InterviewClawdTiktok from '../../../../videos/011-websocket/tictok/p01-a17-interview-clawd-tiktok/Composition';
+import Animation331P01A01SlackDeploy from '../../../../videos/011-websocket/websocket-shorts/p01-a01-slack-deploy/Composition';
+import Animation332P01A02SixtySeconds from '../../../../videos/011-websocket/websocket-shorts/p01-a02-sixty-seconds/Composition';
+import Animation333P01A03PhoenixBenchmark from '../../../../videos/011-websocket/websocket-shorts/p01-a03-phoenix-benchmark/Composition';
+import Animation334P01A04ChatRevocation from '../../../../videos/011-websocket/websocket-shorts/p01-a04-chat-revocation/Composition';
+import Animation335P01A05SlowReader from '../../../../videos/011-websocket/websocket-shorts/p01-a05-slow-reader/Composition';
+import Animation336P01A06Http101 from '../../../../videos/011-websocket/websocket-shorts/p01-a06-http-101/Composition';
+import Animation337P01A07SafeDeploy from '../../../../videos/011-websocket/websocket-shorts/p01-a07-safe-deploy/Composition';
+import Animation338P01A08NetworkPath from '../../../../videos/011-websocket/websocket-shorts/p01-a08-network-path/Composition';
+import Animation339P01A09L4Balancer from '../../../../videos/011-websocket/websocket-shorts/p01-a09-l4-balancer/Composition';
+import Animation340P01A10WafVisibility from '../../../../videos/011-websocket/websocket-shorts/p01-a10-waf-visibility/Composition';
+import Animation341P01A11BrowserToken from '../../../../videos/011-websocket/websocket-shorts/p01-a11-browser-token/Composition';
+import Animation342P01A12IdleFootprint from '../../../../videos/011-websocket/websocket-shorts/p01-a12-idle-footprint/Composition';
+import Animation343P01A13JettyHeap from '../../../../videos/011-websocket/websocket-shorts/p01-a13-jetty-heap/Composition';
+import Animation344P01A14CentrifugoRss from '../../../../videos/011-websocket/websocket-shorts/p01-a14-centrifugo-rss/Composition';
+import Animation345P01A15BrowserSend from '../../../../videos/011-websocket/websocket-shorts/p01-a15-browser-send/Composition';
+import Animation346P01A16LibraryQueues from '../../../../videos/011-websocket/websocket-shorts/p01-a16-library-queues/Composition';
+import Animation347P01A17InterviewClawd from '../../../../videos/011-websocket/websocket-shorts/p01-a17-interview-clawd/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -665,14 +701,16 @@ const V011WebsocketComponents: Record<string, TimelineComponent> = {
   "p04-a08-library-buffers": Animation309P04A08LibraryBuffers,
   "p04-a09-incident-reports": Animation310P04A09IncidentReports,
   "p05-a00-chapter-summary": Animation311P05A00ChapterSummary,
+  "p05-a01-vulnerabilities": Animation312P05A01Vulnerabilities,
+  "p05-a02-clawd-placard": Animation313P05A02ClawdPlacard,
 };
 
 const V011WebsocketOverlay: React.FC = () => (
   <TimelineOverlay
-    anchors={{"chapter-reconnect":50940,"chapter-proxies":269920,"chapter-access":605040,"chapter-slow-client":796660,"chapter-summary":1130240,"reconnect-sources-edit":86000,"p01-a02-reconnect-treatment-start":171800,"network-route-edit":314000,"connection-resources-edit":366000,"tcp-link-types-edit":383000,"proxy-comparison-edit":451500,"timer-reference-edit":496060,"handshake-edit":524000,"rfc-auth-edit":650600,"access-publications-edit":674000,"kubernetes-upgrade-edit":689000,"clawd-bet-edit":706880,"cloudflare-waf-edit":726340,"browser-auth-edit":743000,"access-checks-edit":790560,"slow-client-edit":836080,"connection-memory-edit":883160,"idle-footprint-edit":954340,"memory-publications-edit":963840,"million-connections-edit":1007820,"browser-backpressure-edit":1065940,"websocket-stream-edit":1093060,"library-buffers-edit":1109140,"incident-reports-edit":1134000}}
+    anchors={{"chapter-reconnect":50940,"chapter-proxies":269920,"chapter-access":605040,"chapter-slow-client":796660,"chapter-summary":1130240,"reconnect-sources-edit":86000,"p01-a02-reconnect-treatment-start":171800,"network-route-edit":314000,"connection-resources-edit":366000,"tcp-link-types-edit":383000,"proxy-comparison-edit":451500,"timer-reference-edit":496060,"handshake-edit":524000,"rfc-auth-edit":650600,"access-publications-edit":674000,"kubernetes-upgrade-edit":689000,"clawd-bet-edit":706880,"cloudflare-waf-edit":726340,"browser-auth-edit":743000,"access-checks-edit":790560,"slow-client-edit":836080,"connection-memory-edit":883160,"idle-footprint-edit":954340,"memory-publications-edit":963840,"million-connections-edit":1007820,"browser-backpressure-edit":1065940,"websocket-stream-edit":1093060,"library-buffers-edit":1109140,"incident-reports-edit":1134000,"summary-vulnerabilities-edit":1159540,"clawd-placard-edit":1195320}}
     audio={null}
     components={V011WebsocketComponents}
-    timeline={[{"id":"show-chapter-reconnect","animation":"p01-a00-chapter-reconnect","anchor":"chapter-reconnect","offsetMs":0,"durationMs":4000,"props":{}},{"id":"show-p01-a01-reconnect-sources","animation":"p01-a01-reconnect-sources","anchor":"reconnect-sources-edit","offsetMs":0,"durationMs":83000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p01-a02-reconnect-treatment","animation":"p01-a02-reconnect-treatment","anchor":"p01-a02-reconnect-treatment-start","offsetMs":4000,"durationMs":97900,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-proxies","animation":"p02-a00-chapter-proxies","anchor":"chapter-proxies","offsetMs":4000,"durationMs":4000,"props":{}},{"id":"show-p02-a01-network-route","animation":"p02-a01-network-route","anchor":"network-route-edit","offsetMs":0,"durationMs":49200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a02-connection-resources","animation":"p02-a02-connection-resources","anchor":"connection-resources-edit","offsetMs":0,"durationMs":16700,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a03-tcp-link-types","animation":"p02-a03-tcp-link-types","anchor":"tcp-link-types-edit","offsetMs":0,"durationMs":68500,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a04-proxy-comparison","animation":"p02-a04-proxy-comparison","anchor":"proxy-comparison-edit","offsetMs":0,"durationMs":26340,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a05-timer-reference","animation":"p02-a05-timer-reference","anchor":"timer-reference-edit","offsetMs":0,"durationMs":22940,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a06-handshake","animation":"p02-a06-handshake","anchor":"handshake-edit","offsetMs":0,"durationMs":53000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-access","animation":"p03-a00-chapter-access","anchor":"chapter-access","offsetMs":8000,"durationMs":4000,"props":{}},{"id":"show-p03-a01-rfc-auth","animation":"p03-a01-rfc-auth","anchor":"rfc-auth-edit","offsetMs":0,"durationMs":5000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a02-access-publications","animation":"p03-a02-access-publications","anchor":"access-publications-edit","offsetMs":0,"durationMs":15000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a03-kubernetes-upgrade","animation":"p03-a03-kubernetes-upgrade","anchor":"kubernetes-upgrade-edit","offsetMs":0,"durationMs":17200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a04-clawd-wave","animation":"p03-a04-clawd-wave","anchor":"clawd-bet-edit","offsetMs":0,"durationMs":6400,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a05-cloudflare-waf","animation":"p03-a05-cloudflare-waf","anchor":"cloudflare-waf-edit","offsetMs":0,"durationMs":16060,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a06-browser-auth","animation":"p03-a06-browser-auth","anchor":"browser-auth-edit","offsetMs":0,"durationMs":46560,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a07-access-checks","animation":"p03-a07-access-checks","anchor":"access-checks-edit","offsetMs":0,"durationMs":17660,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-slow-client","animation":"p04-a00-chapter-slow-client","anchor":"chapter-slow-client","offsetMs":12000,"durationMs":4000,"props":{}},{"id":"show-p04-a01-slow-client","animation":"p04-a01-slow-client","anchor":"slow-client-edit","offsetMs":0,"durationMs":39420,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a02-connection-memory","animation":"p04-a02-connection-memory","anchor":"connection-memory-edit","offsetMs":0,"durationMs":67160,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a03-idle-footprint","animation":"p04-a03-idle-footprint","anchor":"idle-footprint-edit","offsetMs":0,"durationMs":4080,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a04-memory-publications","animation":"p04-a04-memory-publications","anchor":"memory-publications-edit","offsetMs":0,"durationMs":43200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a05-million-connections","animation":"p04-a05-million-connections","anchor":"million-connections-edit","offsetMs":0,"durationMs":57480,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a06-browser-backpressure","animation":"p04-a06-browser-backpressure","anchor":"browser-backpressure-edit","offsetMs":0,"durationMs":26420,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a07-websocket-stream","animation":"p04-a07-websocket-stream","anchor":"websocket-stream-edit","offsetMs":0,"durationMs":15400,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a08-library-buffers","animation":"p04-a08-library-buffers","anchor":"library-buffers-edit","offsetMs":0,"durationMs":16920,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a09-incident-reports","animation":"p04-a09-incident-reports","anchor":"incident-reports-edit","offsetMs":0,"durationMs":11820,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-summary","animation":"p05-a00-chapter-summary","anchor":"chapter-summary","offsetMs":16000,"durationMs":4000,"props":{}}]}
+    timeline={[{"id":"show-chapter-reconnect","animation":"p01-a00-chapter-reconnect","anchor":"chapter-reconnect","offsetMs":0,"durationMs":4000,"props":{}},{"id":"show-p01-a01-reconnect-sources","animation":"p01-a01-reconnect-sources","anchor":"reconnect-sources-edit","offsetMs":0,"durationMs":83000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p01-a02-reconnect-treatment","animation":"p01-a02-reconnect-treatment","anchor":"p01-a02-reconnect-treatment-start","offsetMs":4000,"durationMs":97900,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-proxies","animation":"p02-a00-chapter-proxies","anchor":"chapter-proxies","offsetMs":4000,"durationMs":4000,"props":{}},{"id":"show-p02-a01-network-route","animation":"p02-a01-network-route","anchor":"network-route-edit","offsetMs":0,"durationMs":49200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a02-connection-resources","animation":"p02-a02-connection-resources","anchor":"connection-resources-edit","offsetMs":0,"durationMs":16700,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a03-tcp-link-types","animation":"p02-a03-tcp-link-types","anchor":"tcp-link-types-edit","offsetMs":0,"durationMs":68500,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a04-proxy-comparison","animation":"p02-a04-proxy-comparison","anchor":"proxy-comparison-edit","offsetMs":0,"durationMs":26340,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a05-timer-reference","animation":"p02-a05-timer-reference","anchor":"timer-reference-edit","offsetMs":0,"durationMs":22940,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a06-handshake","animation":"p02-a06-handshake","anchor":"handshake-edit","offsetMs":0,"durationMs":53000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-access","animation":"p03-a00-chapter-access","anchor":"chapter-access","offsetMs":8000,"durationMs":4000,"props":{}},{"id":"show-p03-a01-rfc-auth","animation":"p03-a01-rfc-auth","anchor":"rfc-auth-edit","offsetMs":0,"durationMs":5000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a02-access-publications","animation":"p03-a02-access-publications","anchor":"access-publications-edit","offsetMs":0,"durationMs":15000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a03-kubernetes-upgrade","animation":"p03-a03-kubernetes-upgrade","anchor":"kubernetes-upgrade-edit","offsetMs":0,"durationMs":17200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a04-clawd-wave","animation":"p03-a04-clawd-wave","anchor":"clawd-bet-edit","offsetMs":0,"durationMs":6400,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a05-cloudflare-waf","animation":"p03-a05-cloudflare-waf","anchor":"cloudflare-waf-edit","offsetMs":0,"durationMs":16060,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a06-browser-auth","animation":"p03-a06-browser-auth","anchor":"browser-auth-edit","offsetMs":0,"durationMs":46560,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a07-access-checks","animation":"p03-a07-access-checks","anchor":"access-checks-edit","offsetMs":0,"durationMs":17660,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-slow-client","animation":"p04-a00-chapter-slow-client","anchor":"chapter-slow-client","offsetMs":12000,"durationMs":4000,"props":{}},{"id":"show-p04-a01-slow-client","animation":"p04-a01-slow-client","anchor":"slow-client-edit","offsetMs":0,"durationMs":39420,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a02-connection-memory","animation":"p04-a02-connection-memory","anchor":"connection-memory-edit","offsetMs":0,"durationMs":67160,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a03-idle-footprint","animation":"p04-a03-idle-footprint","anchor":"idle-footprint-edit","offsetMs":0,"durationMs":4080,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a04-memory-publications","animation":"p04-a04-memory-publications","anchor":"memory-publications-edit","offsetMs":0,"durationMs":43200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a05-million-connections","animation":"p04-a05-million-connections","anchor":"million-connections-edit","offsetMs":0,"durationMs":57480,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a06-browser-backpressure","animation":"p04-a06-browser-backpressure","anchor":"browser-backpressure-edit","offsetMs":0,"durationMs":26420,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a07-websocket-stream","animation":"p04-a07-websocket-stream","anchor":"websocket-stream-edit","offsetMs":0,"durationMs":15400,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a08-library-buffers","animation":"p04-a08-library-buffers","anchor":"library-buffers-edit","offsetMs":0,"durationMs":16920,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a09-incident-reports","animation":"p04-a09-incident-reports","anchor":"incident-reports-edit","offsetMs":0,"durationMs":11820,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-summary","animation":"p05-a00-chapter-summary","anchor":"chapter-summary","offsetMs":16000,"durationMs":4000,"props":{}},{"id":"show-p05-a01-vulnerabilities","animation":"p05-a01-vulnerabilities","anchor":"summary-vulnerabilities-edit","offsetMs":0,"durationMs":8520,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p05-a02-clawd-placard","animation":"p05-a02-clawd-placard","anchor":"clawd-placard-edit","offsetMs":0,"durationMs":12060,"props":{"previewBackground":"transparent","withAudio":false}}]}
   />
 );
 
@@ -3737,6 +3775,336 @@ export const GeneratedVideoCompositions: React.FC = () => (
           fps={30}
           durationInFrames={355}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-05-Summary">
+        <Composition
+          id="Video-011-websocket-p05-a01-vulnerabilities"
+          component={Animation312P05A01Vulnerabilities}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={256}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-011-websocket-p05-a02-clawd-placard"
+          component={Animation313P05A02ClawdPlacard}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={362}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Shorts">
+        <Composition
+          id="Video-011-websocket-p01-a01-slack-deploy"
+          component={Animation331P01A01SlackDeploy}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1068}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a02-sixty-seconds"
+          component={Animation332P01A02SixtySeconds}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={779}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a03-phoenix-benchmark"
+          component={Animation333P01A03PhoenixBenchmark}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={704}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a04-chat-revocation"
+          component={Animation334P01A04ChatRevocation}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={946}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a05-slow-reader"
+          component={Animation335P01A05SlowReader}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1158}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a06-http-101"
+          component={Animation336P01A06Http101}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1305}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a07-safe-deploy"
+          component={Animation337P01A07SafeDeploy}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1225}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a08-network-path"
+          component={Animation338P01A08NetworkPath}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1300}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a09-l4-balancer"
+          component={Animation339P01A09L4Balancer}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={883}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a10-waf-visibility"
+          component={Animation340P01A10WafVisibility}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={874}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a11-browser-token"
+          component={Animation341P01A11BrowserToken}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={886}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a12-idle-footprint"
+          component={Animation342P01A12IdleFootprint}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={636}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a13-jetty-heap"
+          component={Animation343P01A13JettyHeap}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={518}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a14-centrifugo-rss"
+          component={Animation344P01A14CentrifugoRss}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={683}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a15-browser-send"
+          component={Animation345P01A15BrowserSend}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={622}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a16-library-queues"
+          component={Animation346P01A16LibraryQueues}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={582}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a17-interview-clawd"
+          component={Animation347P01A17InterviewClawd}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={695}
+          defaultProps={{}}
+        />
+      </Folder>
+      <Folder name="TikTok">
+        <Composition
+          id="Video-011-websocket-p01-a01-slack-deploy-tiktok"
+          component={Animation314P01A01SlackDeployTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1068}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a02-sixty-seconds-tiktok"
+          component={Animation315P01A02SixtySecondsTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={779}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a03-phoenix-benchmark-tiktok"
+          component={Animation316P01A03PhoenixBenchmarkTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={704}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a04-chat-revocation-tiktok"
+          component={Animation317P01A04ChatRevocationTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={946}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a05-slow-reader-tiktok"
+          component={Animation318P01A05SlowReaderTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1158}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a06-http-101-tiktok"
+          component={Animation319P01A06Http101Tiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1305}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a07-safe-deploy-tiktok"
+          component={Animation320P01A07SafeDeployTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1225}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a08-network-path-tiktok"
+          component={Animation321P01A08NetworkPathTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1300}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a09-l4-balancer-tiktok"
+          component={Animation322P01A09L4BalancerTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={883}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a10-waf-visibility-tiktok"
+          component={Animation323P01A10WafVisibilityTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={874}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a11-browser-token-tiktok"
+          component={Animation324P01A11BrowserTokenTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={886}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a12-idle-footprint-tiktok"
+          component={Animation325P01A12IdleFootprintTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={636}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a13-jetty-heap-tiktok"
+          component={Animation326P01A13JettyHeapTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={518}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a14-centrifugo-rss-tiktok"
+          component={Animation327P01A14CentrifugoRssTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={683}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a15-browser-send-tiktok"
+          component={Animation328P01A15BrowserSendTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={622}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a16-library-queues-tiktok"
+          component={Animation329P01A16LibraryQueuesTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={582}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-011-websocket-p01-a17-interview-clawd-tiktok"
+          component={Animation330P01A17InterviewClawdTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={695}
+          defaultProps={{}}
         />
       </Folder>
       <Composition

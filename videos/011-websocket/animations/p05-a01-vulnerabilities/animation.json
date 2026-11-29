@@ -1,0 +1,14 @@
+{
+  "id": "p05-a01-vulnerabilities",
+  "part": 5,
+  "order": 1,
+  "title": "Уязвимости и мёртвые соединения",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 8520,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "P-05-Summary"
+}

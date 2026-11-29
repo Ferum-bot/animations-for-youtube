@@ -1,0 +1,12 @@
+{
+  "id": "p01-a16-library-queues",
+  "part": 1,
+  "order": 16,
+  "title": "Кто остановит очередь записи в Netty и Spring?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 19400,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

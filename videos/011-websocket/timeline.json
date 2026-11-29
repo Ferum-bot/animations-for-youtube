@@ -302,5 +302,27 @@
     "offsetMs": 16000,
     "durationMs": 4000,
     "props": {}
+  },
+  {
+    "id": "show-p05-a01-vulnerabilities",
+    "animation": "p05-a01-vulnerabilities",
+    "anchor": "summary-vulnerabilities-edit",
+    "offsetMs": 0,
+    "durationMs": 8520,
+    "props": {
+      "previewBackground": "transparent",
+      "withAudio": false
+    }
+  },
+  {
+    "id": "show-p05-a02-clawd-placard",
+    "animation": "p05-a02-clawd-placard",
+    "anchor": "clawd-placard-edit",
+    "offsetMs": 0,
+    "durationMs": 12060,
+    "props": {
+      "previewBackground": "transparent",
+      "withAudio": false
+    }
   }
 ]

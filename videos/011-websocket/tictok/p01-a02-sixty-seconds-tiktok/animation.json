@@ -1,0 +1,12 @@
+{
+  "id": "p01-a02-sixty-seconds-tiktok",
+  "part": 1,
+  "order": 2,
+  "title": "Почему WebSocket отваливается ровно через 60 секунд?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 25967,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

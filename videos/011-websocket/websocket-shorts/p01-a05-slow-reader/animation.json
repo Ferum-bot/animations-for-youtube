@@ -1,0 +1,12 @@
+{
+  "id": "p01-a05-slow-reader",
+  "part": 1,
+  "order": 5,
+  "title": "Как медленные клиенты кладут сервер быстрым",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 38600,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

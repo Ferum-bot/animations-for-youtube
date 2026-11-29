@@ -1,0 +1,12 @@
+{
+  "id": "p01-a11-browser-token",
+  "part": 1,
+  "order": 11,
+  "title": "Куда положить токен в браузерном WebSocket?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 29533,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

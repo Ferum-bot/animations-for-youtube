@@ -27,5 +27,7 @@
   "browser-backpressure-edit": 1065940,
   "websocket-stream-edit": 1093060,
   "library-buffers-edit": 1109140,
-  "incident-reports-edit": 1134000
+  "incident-reports-edit": 1134000,
+  "summary-vulnerabilities-edit": 1159540,
+  "clawd-placard-edit": 1195320
 }

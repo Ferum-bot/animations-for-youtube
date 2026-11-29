@@ -1,0 +1,12 @@
+{
+  "id": "p01-a03-phoenix-benchmark",
+  "part": 1,
+  "order": 3,
+  "title": "Что делали два миллиона клиентов в тесте Phoenix?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 23467,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

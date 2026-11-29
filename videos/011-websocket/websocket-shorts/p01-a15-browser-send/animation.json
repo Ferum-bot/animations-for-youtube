@@ -1,0 +1,12 @@
+{
+  "id": "p01-a15-browser-send",
+  "part": 1,
+  "order": 15,
+  "title": "send() вернулся. Сообщение уже у получателя?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 20733,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

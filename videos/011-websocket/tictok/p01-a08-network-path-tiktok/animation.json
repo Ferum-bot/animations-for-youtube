@@ -1,0 +1,12 @@
+{
+  "id": "p01-a08-network-path-tiktok",
+  "part": 1,
+  "order": 8,
+  "title": "Куда идёт WebSocket после браузера?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 43333,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

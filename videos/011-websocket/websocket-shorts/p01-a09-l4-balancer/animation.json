@@ -1,0 +1,12 @@
+{
+  "id": "p01-a09-l4-balancer",
+  "part": 1,
+  "order": 9,
+  "title": "У L4-балансировщика одно TCP-соединение или два?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 29433,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p01-a14-centrifugo-rss",
+  "part": 1,
+  "order": 14,
+  "title": "Миллион соединений. Сколько памяти не видно в RSS?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 22767,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

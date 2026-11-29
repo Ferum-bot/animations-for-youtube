@@ -1,0 +1,12 @@
+{
+  "id": "p01-a12-idle-footprint-tiktok",
+  "part": 1,
+  "order": 12,
+  "title": "Сколько памяти ест WebSocket, пока молчит?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 21200,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

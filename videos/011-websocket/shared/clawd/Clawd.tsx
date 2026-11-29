@@ -3,7 +3,10 @@ import {ExtrudeGeometry, Path, Shape} from 'three';
 import type {Material} from 'three';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {makeFinishes} from './finishes';
-import type {ClawdPose} from './pose';
+export type ClawdPose = {
+  x: number; bounce: number; roll: number; yaw: number;
+  lift: number; wag: number; stride: number; walking: number;
+};
 
 // The front-facing sprite in Claude.app's clawd-laptop animation uses a 12 × 8 grid.
 // Its torso is 8 × 6. Each eye and each of the four legs is one pixel wide.
@@ -47,7 +50,9 @@ const Brick: React.FC<{
   return <mesh geometry={geometry} material={surface} castShadow receiveShadow/>;
 };
 
-export const Clawd: React.FC<{pose: ClawdPose}> = ({pose}) => {
+export const Clawd: React.FC<{
+  pose: ClawdPose; point?: number;
+}> = ({pose, point = 0}) => {
   const torso = useMemo(makeTorso, []);
   const finish = useMemo(makeFinishes, []);
   useEffect(() => () => {
@@ -65,11 +70,15 @@ export const Clawd: React.FC<{pose: ClawdPose}> = ({pose}) => {
       </mesh>)}
       {[-1, 1].map(side => {
         const wave = side === 1 ? pose.lift : 0;
-        const angle = wave * (0.48 + 0.28 * pose.wag) + 0.09 * pose.walking * Math.sin(pose.stride);
-        return <group key={side} position={[side * 3.92, 1.55 * wave, 0.26]}
+        const pointing = side === 1 ? point : 0;
+        const angle = 1.42 * pointing + wave * (0.48 + 0.28 * pose.wag) + 0.09 * pose.walking * Math.sin(pose.stride);
+        return <group key={side} position={[side * (3.92 + 0.55 * pointing), 1.55 * wave + 1.5 * pointing, 0.26 + 0.3 * pointing]}
           rotation={[0, 0, side * angle]}>
           <group position={[side * 1.005, 0, 0]}>
             <Brick width={2.16} height={2} depth={1.90} surface={finish.orange}/>
+            {pointing > 0 && <group position={[0.69 + 0.85 * pointing, 0.42, 0.32]} scale={[pointing, 1, 1]}>
+              <Brick width={1.70} height={0.70} depth={0.82} surface={finish.orange}/>
+            </group>}
           </group>
         </group>;
       })}
