@@ -1,0 +1,13 @@
+{
+  "id": "p01-a01-daily-users",
+  "part": 1,
+  "order": 1,
+  "title": "Аудитория Reddit — III квартал 2026",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 6500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "p03-a01-architecture-sources",
+  "part": 3,
+  "order": 1,
+  "title": "Открытый код Reddit и доклад на QCon",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 5900,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

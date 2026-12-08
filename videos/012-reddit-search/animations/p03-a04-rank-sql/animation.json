@@ -1,0 +1,13 @@
+{
+  "id": "p03-a04-rank-sql",
+  "part": 3,
+  "order": 4,
+  "title": "PostgreSQL — SQL с ts_rank",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 9867,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

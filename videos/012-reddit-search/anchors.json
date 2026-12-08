@@ -1,0 +1,10 @@
+{
+  "p01-a01-daily-users-start": 261500,
+  "p01-a02-daily-searches-start": 296533,
+  "p02-a01-search-api-start": 621000,
+  "p03-a01-architecture-sources-start": 676533,
+  "p03-a02-episode-cassandra-start": 773733,
+  "p03-a03-episode-twitter-start": 869000,
+  "p03-a04-rank-sql-start": 1082000,
+  "p03-a05-rank-docs-start": 1121567
+}

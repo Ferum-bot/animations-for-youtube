@@ -1,0 +1,13 @@
+{
+  "id": "p03-a02-episode-cassandra",
+  "part": 3,
+  "order": 2,
+  "title": "Выпуск про Cassandra и ScyllaDB",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 7800,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

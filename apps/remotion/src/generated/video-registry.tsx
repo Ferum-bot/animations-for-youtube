@@ -351,6 +351,14 @@ import Animation344P01A14CentrifugoRss from '../../../../videos/011-websocket/we
 import Animation345P01A15BrowserSend from '../../../../videos/011-websocket/websocket-shorts/p01-a15-browser-send/Composition';
 import Animation346P01A16LibraryQueues from '../../../../videos/011-websocket/websocket-shorts/p01-a16-library-queues/Composition';
 import Animation347P01A17InterviewClawd from '../../../../videos/011-websocket/websocket-shorts/p01-a17-interview-clawd/Composition';
+import Animation348P01A01DailyUsers from '../../../../videos/012-reddit-search/animations/p01-a01-daily-users/Composition';
+import Animation349P01A02DailySearches from '../../../../videos/012-reddit-search/animations/p01-a02-daily-searches/Composition';
+import Animation350P02A01SearchApi from '../../../../videos/012-reddit-search/animations/p02-a01-search-api/Composition';
+import Animation351P03A01ArchitectureSources from '../../../../videos/012-reddit-search/animations/p03-a01-architecture-sources/Composition';
+import Animation352P03A02EpisodeCassandra from '../../../../videos/012-reddit-search/animations/p03-a02-episode-cassandra/Composition';
+import Animation353P03A03EpisodeTwitter from '../../../../videos/012-reddit-search/animations/p03-a03-episode-twitter/Composition';
+import Animation354P03A04RankSql from '../../../../videos/012-reddit-search/animations/p03-a04-rank-sql/Composition';
+import Animation355P03A05RankDocs from '../../../../videos/012-reddit-search/animations/p03-a05-rank-docs/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -711,6 +719,26 @@ const V011WebsocketOverlay: React.FC = () => (
     audio={null}
     components={V011WebsocketComponents}
     timeline={[{"id":"show-chapter-reconnect","animation":"p01-a00-chapter-reconnect","anchor":"chapter-reconnect","offsetMs":0,"durationMs":4000,"props":{}},{"id":"show-p01-a01-reconnect-sources","animation":"p01-a01-reconnect-sources","anchor":"reconnect-sources-edit","offsetMs":0,"durationMs":83000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p01-a02-reconnect-treatment","animation":"p01-a02-reconnect-treatment","anchor":"p01-a02-reconnect-treatment-start","offsetMs":4000,"durationMs":97900,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-proxies","animation":"p02-a00-chapter-proxies","anchor":"chapter-proxies","offsetMs":4000,"durationMs":4000,"props":{}},{"id":"show-p02-a01-network-route","animation":"p02-a01-network-route","anchor":"network-route-edit","offsetMs":0,"durationMs":49200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a02-connection-resources","animation":"p02-a02-connection-resources","anchor":"connection-resources-edit","offsetMs":0,"durationMs":16700,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a03-tcp-link-types","animation":"p02-a03-tcp-link-types","anchor":"tcp-link-types-edit","offsetMs":0,"durationMs":68500,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a04-proxy-comparison","animation":"p02-a04-proxy-comparison","anchor":"proxy-comparison-edit","offsetMs":0,"durationMs":26340,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a05-timer-reference","animation":"p02-a05-timer-reference","anchor":"timer-reference-edit","offsetMs":0,"durationMs":22940,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p02-a06-handshake","animation":"p02-a06-handshake","anchor":"handshake-edit","offsetMs":0,"durationMs":53000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-access","animation":"p03-a00-chapter-access","anchor":"chapter-access","offsetMs":8000,"durationMs":4000,"props":{}},{"id":"show-p03-a01-rfc-auth","animation":"p03-a01-rfc-auth","anchor":"rfc-auth-edit","offsetMs":0,"durationMs":5000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a02-access-publications","animation":"p03-a02-access-publications","anchor":"access-publications-edit","offsetMs":0,"durationMs":15000,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a03-kubernetes-upgrade","animation":"p03-a03-kubernetes-upgrade","anchor":"kubernetes-upgrade-edit","offsetMs":0,"durationMs":17200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a04-clawd-wave","animation":"p03-a04-clawd-wave","anchor":"clawd-bet-edit","offsetMs":0,"durationMs":6400,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a05-cloudflare-waf","animation":"p03-a05-cloudflare-waf","anchor":"cloudflare-waf-edit","offsetMs":0,"durationMs":16060,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a06-browser-auth","animation":"p03-a06-browser-auth","anchor":"browser-auth-edit","offsetMs":0,"durationMs":46560,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p03-a07-access-checks","animation":"p03-a07-access-checks","anchor":"access-checks-edit","offsetMs":0,"durationMs":17660,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-slow-client","animation":"p04-a00-chapter-slow-client","anchor":"chapter-slow-client","offsetMs":12000,"durationMs":4000,"props":{}},{"id":"show-p04-a01-slow-client","animation":"p04-a01-slow-client","anchor":"slow-client-edit","offsetMs":0,"durationMs":39420,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a02-connection-memory","animation":"p04-a02-connection-memory","anchor":"connection-memory-edit","offsetMs":0,"durationMs":67160,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a03-idle-footprint","animation":"p04-a03-idle-footprint","anchor":"idle-footprint-edit","offsetMs":0,"durationMs":4080,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a04-memory-publications","animation":"p04-a04-memory-publications","anchor":"memory-publications-edit","offsetMs":0,"durationMs":43200,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a05-million-connections","animation":"p04-a05-million-connections","anchor":"million-connections-edit","offsetMs":0,"durationMs":57480,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a06-browser-backpressure","animation":"p04-a06-browser-backpressure","anchor":"browser-backpressure-edit","offsetMs":0,"durationMs":26420,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a07-websocket-stream","animation":"p04-a07-websocket-stream","anchor":"websocket-stream-edit","offsetMs":0,"durationMs":15400,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a08-library-buffers","animation":"p04-a08-library-buffers","anchor":"library-buffers-edit","offsetMs":0,"durationMs":16920,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p04-a09-incident-reports","animation":"p04-a09-incident-reports","anchor":"incident-reports-edit","offsetMs":0,"durationMs":11820,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-chapter-summary","animation":"p05-a00-chapter-summary","anchor":"chapter-summary","offsetMs":16000,"durationMs":4000,"props":{}},{"id":"show-p05-a01-vulnerabilities","animation":"p05-a01-vulnerabilities","anchor":"summary-vulnerabilities-edit","offsetMs":0,"durationMs":8520,"props":{"previewBackground":"transparent","withAudio":false}},{"id":"show-p05-a02-clawd-placard","animation":"p05-a02-clawd-placard","anchor":"clawd-placard-edit","offsetMs":0,"durationMs":12060,"props":{"previewBackground":"transparent","withAudio":false}}]}
+  />
+);
+
+const V012RedditSearchComponents: Record<string, TimelineComponent> = {
+  "p01-a01-daily-users": Animation348P01A01DailyUsers,
+  "p01-a02-daily-searches": Animation349P01A02DailySearches,
+  "p02-a01-search-api": Animation350P02A01SearchApi,
+  "p03-a01-architecture-sources": Animation351P03A01ArchitectureSources,
+  "p03-a02-episode-cassandra": Animation352P03A02EpisodeCassandra,
+  "p03-a03-episode-twitter": Animation353P03A03EpisodeTwitter,
+  "p03-a04-rank-sql": Animation354P03A04RankSql,
+  "p03-a05-rank-docs": Animation355P03A05RankDocs,
+};
+
+const V012RedditSearchOverlay: React.FC = () => (
+  <TimelineOverlay
+    anchors={{"p01-a01-daily-users-start":261500,"p01-a02-daily-searches-start":296533,"p02-a01-search-api-start":621000,"p03-a01-architecture-sources-start":676533,"p03-a02-episode-cassandra-start":773733,"p03-a03-episode-twitter-start":869000,"p03-a04-rank-sql-start":1082000,"p03-a05-rank-docs-start":1121567}}
+    audio={null}
+    components={V012RedditSearchComponents}
+    timeline={[{"id":"show-p01-a01-daily-users","animation":"p01-a01-daily-users","anchor":"p01-a01-daily-users-start","offsetMs":0,"durationMs":6500,"props":{}},{"id":"show-p01-a02-daily-searches","animation":"p01-a02-daily-searches","anchor":"p01-a02-daily-searches-start","offsetMs":0,"durationMs":7000,"props":{}},{"id":"show-p02-a01-search-api","animation":"p02-a01-search-api","anchor":"p02-a01-search-api-start","offsetMs":0,"durationMs":42400,"props":{}},{"id":"show-p03-a01-architecture-sources","animation":"p03-a01-architecture-sources","anchor":"p03-a01-architecture-sources-start","offsetMs":0,"durationMs":5900,"props":{}},{"id":"show-p03-a02-episode-cassandra","animation":"p03-a02-episode-cassandra","anchor":"p03-a02-episode-cassandra-start","offsetMs":0,"durationMs":7800,"props":{}},{"id":"show-p03-a03-episode-twitter","animation":"p03-a03-episode-twitter","anchor":"p03-a03-episode-twitter-start","offsetMs":0,"durationMs":8333,"props":{}},{"id":"show-p03-a04-rank-sql","animation":"p03-a04-rank-sql","anchor":"p03-a04-rank-sql-start","offsetMs":0,"durationMs":9867,"props":{}},{"id":"show-p03-a05-rank-docs","animation":"p03-a05-rank-docs","anchor":"p03-a05-rank-docs-start","offsetMs":0,"durationMs":7100,"props":{}}]}
   />
 );
 
@@ -4114,6 +4142,94 @@ export const GeneratedVideoCompositions: React.FC = () => (
         height={1440}
         fps={30}
         durationInFrames={36411}
+      />
+    </Folder>
+    <Folder name="V-012-reddit-search">
+      <Folder name="P-01">
+        <Composition
+          id="Video-012-reddit-search-p01-a01-daily-users"
+          component={Animation348P01A01DailyUsers}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={195}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a02-daily-searches"
+          component={Animation349P01A02DailySearches}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={210}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-02">
+        <Composition
+          id="Video-012-reddit-search-p02-a01-search-api"
+          component={Animation350P02A01SearchApi}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1272}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-03">
+        <Composition
+          id="Video-012-reddit-search-p03-a01-architecture-sources"
+          component={Animation351P03A01ArchitectureSources}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={177}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p03-a02-episode-cassandra"
+          component={Animation352P03A02EpisodeCassandra}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={234}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p03-a03-episode-twitter"
+          component={Animation353P03A03EpisodeTwitter}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={250}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p03-a04-rank-sql"
+          component={Animation354P03A04RankSql}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={296}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p03-a05-rank-docs"
+          component={Animation355P03A05RankDocs}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={213}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Composition
+        id="Video-012-reddit-search-Overlay"
+        component={V012RedditSearchOverlay}
+        width={2560}
+        height={1440}
+        fps={30}
+        durationInFrames={130541}
       />
     </Folder>
   </>

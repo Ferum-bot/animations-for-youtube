@@ -1,0 +1,13 @@
+{
+  "id": "p03-a05-rank-docs",
+  "part": 3,
+  "order": 5,
+  "title": "PostgreSQL — стоимость ранжирования",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 7100,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

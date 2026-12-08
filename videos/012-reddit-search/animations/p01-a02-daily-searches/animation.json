@@ -1,0 +1,13 @@
+{
+  "id": "p01-a02-daily-searches",
+  "part": 1,
+  "order": 2,
+  "title": "Поисковые запросы Reddit — декабрь 2024",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 7000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

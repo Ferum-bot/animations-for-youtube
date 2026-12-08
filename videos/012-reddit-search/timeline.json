@@ -1,0 +1,66 @@
+[
+  {
+    "id": "show-p01-a01-daily-users",
+    "animation": "p01-a01-daily-users",
+    "anchor": "p01-a01-daily-users-start",
+    "offsetMs": 0,
+    "durationMs": 6500,
+    "props": {}
+  },
+  {
+    "id": "show-p01-a02-daily-searches",
+    "animation": "p01-a02-daily-searches",
+    "anchor": "p01-a02-daily-searches-start",
+    "offsetMs": 0,
+    "durationMs": 7000,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a01-search-api",
+    "animation": "p02-a01-search-api",
+    "anchor": "p02-a01-search-api-start",
+    "offsetMs": 0,
+    "durationMs": 42400,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a01-architecture-sources",
+    "animation": "p03-a01-architecture-sources",
+    "anchor": "p03-a01-architecture-sources-start",
+    "offsetMs": 0,
+    "durationMs": 5900,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a02-episode-cassandra",
+    "animation": "p03-a02-episode-cassandra",
+    "anchor": "p03-a02-episode-cassandra-start",
+    "offsetMs": 0,
+    "durationMs": 7800,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a03-episode-twitter",
+    "animation": "p03-a03-episode-twitter",
+    "anchor": "p03-a03-episode-twitter-start",
+    "offsetMs": 0,
+    "durationMs": 8333,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a04-rank-sql",
+    "animation": "p03-a04-rank-sql",
+    "anchor": "p03-a04-rank-sql-start",
+    "offsetMs": 0,
+    "durationMs": 9867,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a05-rank-docs",
+    "animation": "p03-a05-rank-docs",
+    "anchor": "p03-a05-rank-docs-start",
+    "offsetMs": 0,
+    "durationMs": 7100,
+    "props": {}
+  }
+]

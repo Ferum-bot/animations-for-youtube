@@ -1,0 +1,13 @@
+{
+  "id": "p02-a01-search-api",
+  "part": 2,
+  "order": 1,
+  "title": "API поиска — запросы, курсор и score",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 42400,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

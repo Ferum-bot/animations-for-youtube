@@ -1,0 +1,13 @@
+{
+  "id": "p03-a03-episode-twitter",
+  "part": 3,
+  "order": 3,
+  "title": "Выпуск про Twitter",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 8333,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}
