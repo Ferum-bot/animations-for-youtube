@@ -1,0 +1,13 @@
+{
+  "id": "p04-a02-engine-lookup",
+  "part": 4,
+  "order": 2,
+  "title": "Запрос, анализатор и словарь",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 110133,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

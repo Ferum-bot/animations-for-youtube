@@ -1,0 +1,13 @@
+{
+  "id": "p04-a03-engine-segment",
+  "part": 4,
+  "order": 3,
+  "title": "Документ внутри сегмента Lucene",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 196500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

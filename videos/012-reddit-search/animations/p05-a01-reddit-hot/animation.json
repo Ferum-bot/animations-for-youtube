@@ -1,0 +1,13 @@
+{
+  "id": "p05-a01-reddit-hot",
+  "part": 5,
+  "order": 1,
+  "title": "Формула Reddit Hot",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 4000,
+  "defaultProps": {
+    "themeId": "graphite",
+    "transparent": true
+  }
+}

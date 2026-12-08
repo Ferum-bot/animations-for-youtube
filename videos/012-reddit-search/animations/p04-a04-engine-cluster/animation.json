@@ -1,0 +1,13 @@
+{
+  "id": "p04-a04-engine-cluster",
+  "part": 4,
+  "order": 4,
+  "title": "Индексы, шарды и узлы кластера",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 202967,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

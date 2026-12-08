@@ -359,6 +359,11 @@ import Animation352P03A02EpisodeCassandra from '../../../../videos/012-reddit-se
 import Animation353P03A03EpisodeTwitter from '../../../../videos/012-reddit-search/animations/p03-a03-episode-twitter/Composition';
 import Animation354P03A04RankSql from '../../../../videos/012-reddit-search/animations/p03-a04-rank-sql/Composition';
 import Animation355P03A05RankDocs from '../../../../videos/012-reddit-search/animations/p03-a05-rank-docs/Composition';
+import Animation356P04A01EngineServer from '../../../../videos/012-reddit-search/animations/p04-a01-engine-server/Composition';
+import Animation357P04A02EngineLookup from '../../../../videos/012-reddit-search/animations/p04-a02-engine-lookup/Composition';
+import Animation358P04A03EngineSegment from '../../../../videos/012-reddit-search/animations/p04-a03-engine-segment/Composition';
+import Animation359P04A04EngineCluster from '../../../../videos/012-reddit-search/animations/p04-a04-engine-cluster/Composition';
+import Animation360P04A05EngineRouting from '../../../../videos/012-reddit-search/animations/p04-a05-engine-routing/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -731,14 +736,19 @@ const V012RedditSearchComponents: Record<string, TimelineComponent> = {
   "p03-a03-episode-twitter": Animation353P03A03EpisodeTwitter,
   "p03-a04-rank-sql": Animation354P03A04RankSql,
   "p03-a05-rank-docs": Animation355P03A05RankDocs,
+  "p04-a01-engine-server": Animation356P04A01EngineServer,
+  "p04-a02-engine-lookup": Animation357P04A02EngineLookup,
+  "p04-a03-engine-segment": Animation358P04A03EngineSegment,
+  "p04-a04-engine-cluster": Animation359P04A04EngineCluster,
+  "p04-a05-engine-routing": Animation360P04A05EngineRouting,
 };
 
 const V012RedditSearchOverlay: React.FC = () => (
   <TimelineOverlay
-    anchors={{"p01-a01-daily-users-start":261500,"p01-a02-daily-searches-start":296533,"p02-a01-search-api-start":621000,"p03-a01-architecture-sources-start":676533,"p03-a02-episode-cassandra-start":773733,"p03-a03-episode-twitter-start":869000,"p03-a04-rank-sql-start":1082000,"p03-a05-rank-docs-start":1121567}}
+    anchors={{"p01-a01-daily-users-start":261500,"p01-a02-daily-searches-start":296533,"p02-a01-search-api-start":621000,"p03-a01-architecture-sources-start":676533,"p03-a02-episode-cassandra-start":773733,"p03-a03-episode-twitter-start":869000,"p03-a04-rank-sql-start":1082000,"p03-a05-rank-docs-start":1121567,"p04-a01-engine-server-start":1247500,"p04-a02-engine-lookup-start":1405733,"p04-a03-engine-segment-start":1515867,"p04-a04-engine-cluster-start":1712367,"p04-a05-engine-routing-start":1915333}}
     audio={null}
     components={V012RedditSearchComponents}
-    timeline={[{"id":"show-p01-a01-daily-users","animation":"p01-a01-daily-users","anchor":"p01-a01-daily-users-start","offsetMs":0,"durationMs":6500,"props":{}},{"id":"show-p01-a02-daily-searches","animation":"p01-a02-daily-searches","anchor":"p01-a02-daily-searches-start","offsetMs":0,"durationMs":7000,"props":{}},{"id":"show-p02-a01-search-api","animation":"p02-a01-search-api","anchor":"p02-a01-search-api-start","offsetMs":0,"durationMs":42400,"props":{}},{"id":"show-p03-a01-architecture-sources","animation":"p03-a01-architecture-sources","anchor":"p03-a01-architecture-sources-start","offsetMs":0,"durationMs":5900,"props":{}},{"id":"show-p03-a02-episode-cassandra","animation":"p03-a02-episode-cassandra","anchor":"p03-a02-episode-cassandra-start","offsetMs":0,"durationMs":7800,"props":{}},{"id":"show-p03-a03-episode-twitter","animation":"p03-a03-episode-twitter","anchor":"p03-a03-episode-twitter-start","offsetMs":0,"durationMs":8333,"props":{}},{"id":"show-p03-a04-rank-sql","animation":"p03-a04-rank-sql","anchor":"p03-a04-rank-sql-start","offsetMs":0,"durationMs":9867,"props":{}},{"id":"show-p03-a05-rank-docs","animation":"p03-a05-rank-docs","anchor":"p03-a05-rank-docs-start","offsetMs":0,"durationMs":7100,"props":{}}]}
+    timeline={[{"id":"show-p01-a01-daily-users","animation":"p01-a01-daily-users","anchor":"p01-a01-daily-users-start","offsetMs":0,"durationMs":6500,"props":{}},{"id":"show-p01-a02-daily-searches","animation":"p01-a02-daily-searches","anchor":"p01-a02-daily-searches-start","offsetMs":0,"durationMs":7000,"props":{}},{"id":"show-p02-a01-search-api","animation":"p02-a01-search-api","anchor":"p02-a01-search-api-start","offsetMs":0,"durationMs":42400,"props":{}},{"id":"show-p03-a01-architecture-sources","animation":"p03-a01-architecture-sources","anchor":"p03-a01-architecture-sources-start","offsetMs":0,"durationMs":5900,"props":{}},{"id":"show-p03-a02-episode-cassandra","animation":"p03-a02-episode-cassandra","anchor":"p03-a02-episode-cassandra-start","offsetMs":0,"durationMs":7800,"props":{}},{"id":"show-p03-a03-episode-twitter","animation":"p03-a03-episode-twitter","anchor":"p03-a03-episode-twitter-start","offsetMs":0,"durationMs":8333,"props":{}},{"id":"show-p03-a04-rank-sql","animation":"p03-a04-rank-sql","anchor":"p03-a04-rank-sql-start","offsetMs":0,"durationMs":9867,"props":{}},{"id":"show-p03-a05-rank-docs","animation":"p03-a05-rank-docs","anchor":"p03-a05-rank-docs-start","offsetMs":0,"durationMs":7100,"props":{}},{"id":"show-p04-a01-engine-server","animation":"p04-a01-engine-server","anchor":"p04-a01-engine-server-start","offsetMs":0,"durationMs":158233,"props":{}},{"id":"show-p04-a02-engine-lookup","animation":"p04-a02-engine-lookup","anchor":"p04-a02-engine-lookup-start","offsetMs":0,"durationMs":110133,"props":{}},{"id":"show-p04-a03-engine-segment","animation":"p04-a03-engine-segment","anchor":"p04-a03-engine-segment-start","offsetMs":0,"durationMs":196500,"props":{}},{"id":"show-p04-a04-engine-cluster","animation":"p04-a04-engine-cluster","anchor":"p04-a04-engine-cluster-start","offsetMs":0,"durationMs":202967,"props":{}},{"id":"show-p04-a05-engine-routing","animation":"p04-a05-engine-routing","anchor":"p04-a05-engine-routing-start","offsetMs":0,"durationMs":169033,"props":{}}]}
   />
 );
 
@@ -4220,6 +4230,53 @@ export const GeneratedVideoCompositions: React.FC = () => (
           height={1440}
           fps={30}
           durationInFrames={213}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-04">
+        <Composition
+          id="Video-012-reddit-search-p04-a01-engine-server"
+          component={Animation356P04A01EngineServer}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={4747}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p04-a02-engine-lookup"
+          component={Animation357P04A02EngineLookup}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={3304}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p04-a03-engine-segment"
+          component={Animation358P04A03EngineSegment}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={5895}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p04-a04-engine-cluster"
+          component={Animation359P04A04EngineCluster}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={6089}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p04-a05-engine-routing"
+          component={Animation360P04A05EngineRouting}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={5071}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
         />
       </Folder>

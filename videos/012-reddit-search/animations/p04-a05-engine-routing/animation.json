@@ -1,0 +1,13 @@
+{
+  "id": "p04-a05-engine-routing",
+  "part": 4,
+  "order": 5,
+  "title": "Маршрутизация, запись и поиск",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 169033,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

@@ -6,5 +6,11 @@
   "p03-a02-episode-cassandra-start": 773733,
   "p03-a03-episode-twitter-start": 869000,
   "p03-a04-rank-sql-start": 1082000,
-  "p03-a05-rank-docs-start": 1121567
+  "p03-a05-rank-docs-start": 1121567,
+  "p04-a01-engine-server-start": 1247500,
+  "p04-a02-engine-lookup-start": 1405733,
+  "p04-a03-engine-segment-start": 1515867,
+  "p04-a04-engine-cluster-start": 1712367,
+  "p04-a05-engine-routing-start": 1915333,
+  "p05-a01-reddit-hot-start": 0
 }

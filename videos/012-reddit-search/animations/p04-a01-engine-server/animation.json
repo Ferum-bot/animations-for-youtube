@@ -1,0 +1,13 @@
+{
+  "id": "p04-a01-engine-server",
+  "part": 4,
+  "order": 1,
+  "title": "Поисковый сервер и три слоя",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 158233,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}
