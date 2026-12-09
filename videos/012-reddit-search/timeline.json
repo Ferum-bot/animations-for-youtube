@@ -108,10 +108,55 @@
     "animation": "p05-a01-reddit-hot",
     "anchor": "p05-a01-reddit-hot-start",
     "offsetMs": 0,
-    "durationMs": 4000,
-    "props": {
-      "themeId": "graphite",
-      "transparent": true
-    }
+    "durationMs": 36133,
+    "props": {}
+  },
+  {
+    "id": "show-p05-a02-opensearch-mapping",
+    "animation": "p05-a02-opensearch-mapping",
+    "anchor": "p05-a02-opensearch-mapping-start",
+    "offsetMs": 0,
+    "durationMs": 97367,
+    "props": {}
+  },
+  {
+    "id": "show-p06-a01-quarter-planner",
+    "animation": "p06-a01-quarter-planner",
+    "anchor": "p06-a01-quarter-planner-start",
+    "offsetMs": 0,
+    "durationMs": 36467,
+    "props": {}
+  },
+  {
+    "id": "show-p07-a01-query-ranking",
+    "animation": "p07-a01-query-ranking",
+    "anchor": "p07-a01-query-ranking-start",
+    "offsetMs": 0,
+    "durationMs": 101000,
+    "props": {}
+  },
+  {
+    "id": "show-p08-a01-freshness-budget",
+    "animation": "p08-a01-freshness-budget",
+    "anchor": "p08-a01-freshness-budget-start",
+    "offsetMs": 0,
+    "durationMs": 25500,
+    "props": {}
+  },
+  {
+    "id": "show-p09-a01-opensearch-guardrails",
+    "animation": "p09-a01-opensearch-guardrails",
+    "anchor": "p09-a01-opensearch-guardrails-start",
+    "offsetMs": 0,
+    "durationMs": 12733,
+    "props": {}
+  },
+  {
+    "id": "show-p07-a02-text-analyzer",
+    "animation": "p07-a02-text-analyzer",
+    "anchor": "p07-a02-text-analyzer-start",
+    "offsetMs": 0,
+    "durationMs": 80000,
+    "props": {}
   }
 ]

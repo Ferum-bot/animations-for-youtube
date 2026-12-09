@@ -5,9 +5,9 @@
   "title": "Формула Reddit Hot",
   "kind": "2d",
   "designSystem": "v2",
-  "durationMs": 4000,
+  "durationMs": 36133,
   "defaultProps": {
-    "themeId": "graphite",
-    "transparent": true
+    "previewBackground": "photo",
+    "withAudio": true
   }
 }

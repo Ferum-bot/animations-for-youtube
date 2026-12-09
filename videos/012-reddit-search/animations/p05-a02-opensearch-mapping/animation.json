@@ -1,0 +1,13 @@
+{
+  "id": "p05-a02-opensearch-mapping",
+  "part": 5,
+  "order": 2,
+  "title": "Маппинг OpenSearch и размер шарда",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 97367,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

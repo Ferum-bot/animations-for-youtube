@@ -1,0 +1,13 @@
+{
+  "id": "p08-a01-freshness-budget",
+  "part": 8,
+  "order": 1,
+  "title": "Бюджет свежести поиска",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 25500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

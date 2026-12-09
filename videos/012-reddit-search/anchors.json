@@ -12,5 +12,11 @@
   "p04-a03-engine-segment-start": 1515867,
   "p04-a04-engine-cluster-start": 1712367,
   "p04-a05-engine-routing-start": 1915333,
-  "p05-a01-reddit-hot-start": 0
+  "p05-a01-reddit-hot-start": 2227833,
+  "p05-a02-opensearch-mapping-start": 2302067,
+  "p06-a01-quarter-planner-start": 2632533,
+  "p07-a01-query-ranking-start": 3277000,
+  "p08-a01-freshness-budget-start": 3706500,
+  "p09-a01-opensearch-guardrails-start": 4237200,
+  "p07-a02-text-analyzer-start": 3079000
 }

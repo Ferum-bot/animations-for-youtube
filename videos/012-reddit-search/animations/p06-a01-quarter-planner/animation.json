@@ -1,0 +1,13 @@
+{
+  "id": "p06-a01-quarter-planner",
+  "part": 6,
+  "order": 1,
+  "title": "Поиск по квартальным индексам",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 36467,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "p07-a02-text-analyzer",
+  "part": 7,
+  "order": 2,
+  "title": "Как анализатор меняет смысл поиска",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 80000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

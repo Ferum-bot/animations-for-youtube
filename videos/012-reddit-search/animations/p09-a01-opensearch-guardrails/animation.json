@@ -1,0 +1,13 @@
+{
+  "id": "p09-a01-opensearch-guardrails",
+  "part": 9,
+  "order": 1,
+  "title": "Настройки защиты OpenSearch",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 12733,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

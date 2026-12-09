@@ -1,0 +1,13 @@
+{
+  "id": "p07-a01-query-ranking",
+  "part": 7,
+  "order": 1,
+  "title": "Поисковый запрос, BM25 и голоса",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 101000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}
