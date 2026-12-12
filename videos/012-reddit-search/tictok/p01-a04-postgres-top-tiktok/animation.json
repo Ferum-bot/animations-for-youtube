@@ -1,0 +1,12 @@
+{
+  "id": "p01-a04-postgres-top-tiktok",
+  "part": 1,
+  "order": 4,
+  "title": "Два миллиона постов ради 25",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 41267,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

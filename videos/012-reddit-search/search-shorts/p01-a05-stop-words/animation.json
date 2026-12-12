@@ -1,0 +1,12 @@
+{
+  "id": "p01-a05-stop-words",
+  "part": 1,
+  "order": 5,
+  "title": "Как поиск потерял The Who",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 20400,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p01-a08-vote-rewrite-tiktok",
+  "part": 1,
+  "order": 8,
+  "title": "Один лайк переписывает весь пост",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 25767,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

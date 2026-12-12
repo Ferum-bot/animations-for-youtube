@@ -1,9 +1,15 @@
 import React from 'react';
 import {Img, staticFile} from 'remotion';
-import {arrive, mix} from '@channel/motion-v2';
-import type {Platform} from './BrokerShort';
+import {arrive, mix} from '../motion';
+import type {Platform} from './PresenterShort';
 
-export function EndCard({platform,elapsed}: {platform: Platform; elapsed: number}) {
+export type EpisodeCover = {
+  readonly image: string;
+  readonly title: string;
+  readonly imageStyle?: React.CSSProperties;
+};
+
+export function EpisodeEndCard({platform, elapsed, cover}: {platform: Platform; elapsed: number; cover: EpisodeCover}) {
   const youtube = platform === 'shorts';
   const phase = Math.max(0, elapsed - 350) / 1800;
   const breath = (1 - Math.cos(2 * Math.PI * phase)) / 2;
@@ -14,10 +20,10 @@ export function EndCard({platform,elapsed}: {platform: Platform; elapsed: number
     </div>
     <div style={{transform:youtube ? undefined : `scale(${mix(1,1.045,breath)})`,transformOrigin:'center'}}>
       <div style={{position:'relative', width:'100%', aspectRatio:'840 / 472', overflow:'hidden', borderRadius:17}}>
-        <Img src={staticFile('assets/010-binance/vertical/binance-youtube.png')}
-          style={{position:'absolute',width:'106.19%',left:'-4.05%',top:'-3.39%'}}/>
+        <Img src={staticFile(cover.image)}
+          style={cover.imageStyle ?? {width:'100%',height:'100%',objectFit:'cover'}}/>
       </div>
-      <div style={{fontSize:55,fontWeight:800,lineHeight:1.16,marginTop:35}}>System Design —<br/>Проектируем свой Binance</div>
+      <div style={{fontSize:55,fontWeight:800,lineHeight:1.16,marginTop:35}}>System Design —<br/>{cover.title}</div>
     </div>
     {youtube ? <div style={{display:'flex',alignItems:'center',gap:24,width:'max-content',
       marginTop:48,color:'#155f9f',fontSize:54,fontWeight:700,lineHeight:1.12,

@@ -371,6 +371,42 @@ import Animation364P07A01QueryRanking from '../../../../videos/012-reddit-search
 import Animation365P07A02TextAnalyzer from '../../../../videos/012-reddit-search/animations/p07-a02-text-analyzer/Composition';
 import Animation366P08A01FreshnessBudget from '../../../../videos/012-reddit-search/animations/p08-a01-freshness-budget/Composition';
 import Animation367P09A01OpensearchGuardrails from '../../../../videos/012-reddit-search/animations/p09-a01-opensearch-guardrails/Composition';
+import Animation368P01A01WhatIsOpensearch from '../../../../videos/012-reddit-search/search-shorts/p01-a01-what-is-opensearch/Composition';
+import Animation369P01A02TailLatency from '../../../../videos/012-reddit-search/search-shorts/p01-a02-tail-latency/Composition';
+import Animation370P01A03MissingPost from '../../../../videos/012-reddit-search/search-shorts/p01-a03-missing-post/Composition';
+import Animation371P01A04PostgresTop from '../../../../videos/012-reddit-search/search-shorts/p01-a04-postgres-top/Composition';
+import Animation372P01A05StopWords from '../../../../videos/012-reddit-search/search-shorts/p01-a05-stop-words/Composition';
+import Animation373P01A06SearchFamily from '../../../../videos/012-reddit-search/search-shorts/p01-a06-search-family/Composition';
+import Animation374P01A07RedditHot from '../../../../videos/012-reddit-search/search-shorts/p01-a07-reddit-hot/Composition';
+import Animation375P01A08VoteRewrite from '../../../../videos/012-reddit-search/search-shorts/p01-a08-vote-rewrite/Composition';
+import Animation376P01A09QueryFetch from '../../../../videos/012-reddit-search/search-shorts/p01-a09-query-fetch/Composition';
+import Animation377P01A10DiskBudget from '../../../../videos/012-reddit-search/search-shorts/p01-a10-disk-budget/Composition';
+import Animation378P01A11InvertedIndex from '../../../../videos/012-reddit-search/search-shorts/p01-a11-inverted-index/Composition';
+import Animation379P01A12CacheStampede from '../../../../videos/012-reddit-search/search-shorts/p01-a12-cache-stampede/Composition';
+import Animation380P01A13PrivateCommunity from '../../../../videos/012-reddit-search/search-shorts/p01-a13-private-community/Composition';
+import Animation381P01A14FieldStorage from '../../../../videos/012-reddit-search/search-shorts/p01-a14-field-storage/Composition';
+import Animation382P01A15ShardCopies from '../../../../videos/012-reddit-search/search-shorts/p01-a15-shard-copies/Composition';
+import Animation383P01A16VectorSearch from '../../../../videos/012-reddit-search/search-shorts/p01-a16-vector-search/Composition';
+import Animation384P01A17QuarterSearch from '../../../../videos/012-reddit-search/search-shorts/p01-a17-quarter-search/Composition';
+import Animation385P01A18SegmentMerge from '../../../../videos/012-reddit-search/search-shorts/p01-a18-segment-merge/Composition';
+import Animation386P01A01WhatIsOpensearchTiktok from '../../../../videos/012-reddit-search/tictok/p01-a01-what-is-opensearch-tiktok/Composition';
+import Animation387P01A02TailLatencyTiktok from '../../../../videos/012-reddit-search/tictok/p01-a02-tail-latency-tiktok/Composition';
+import Animation388P01A03MissingPostTiktok from '../../../../videos/012-reddit-search/tictok/p01-a03-missing-post-tiktok/Composition';
+import Animation389P01A04PostgresTopTiktok from '../../../../videos/012-reddit-search/tictok/p01-a04-postgres-top-tiktok/Composition';
+import Animation390P01A05StopWordsTiktok from '../../../../videos/012-reddit-search/tictok/p01-a05-stop-words-tiktok/Composition';
+import Animation391P01A06SearchFamilyTiktok from '../../../../videos/012-reddit-search/tictok/p01-a06-search-family-tiktok/Composition';
+import Animation392P01A07RedditHotTiktok from '../../../../videos/012-reddit-search/tictok/p01-a07-reddit-hot-tiktok/Composition';
+import Animation393P01A08VoteRewriteTiktok from '../../../../videos/012-reddit-search/tictok/p01-a08-vote-rewrite-tiktok/Composition';
+import Animation394P01A09QueryFetchTiktok from '../../../../videos/012-reddit-search/tictok/p01-a09-query-fetch-tiktok/Composition';
+import Animation395P01A10DiskBudgetTiktok from '../../../../videos/012-reddit-search/tictok/p01-a10-disk-budget-tiktok/Composition';
+import Animation396P01A11InvertedIndexTiktok from '../../../../videos/012-reddit-search/tictok/p01-a11-inverted-index-tiktok/Composition';
+import Animation397P01A12CacheStampedeTiktok from '../../../../videos/012-reddit-search/tictok/p01-a12-cache-stampede-tiktok/Composition';
+import Animation398P01A13PrivateCommunityTiktok from '../../../../videos/012-reddit-search/tictok/p01-a13-private-community-tiktok/Composition';
+import Animation399P01A14FieldStorageTiktok from '../../../../videos/012-reddit-search/tictok/p01-a14-field-storage-tiktok/Composition';
+import Animation400P01A15ShardCopiesTiktok from '../../../../videos/012-reddit-search/tictok/p01-a15-shard-copies-tiktok/Composition';
+import Animation401P01A16VectorSearchTiktok from '../../../../videos/012-reddit-search/tictok/p01-a16-vector-search-tiktok/Composition';
+import Animation402P01A17QuarterSearchTiktok from '../../../../videos/012-reddit-search/tictok/p01-a17-quarter-search-tiktok/Composition';
+import Animation403P01A18SegmentMergeTiktok from '../../../../videos/012-reddit-search/tictok/p01-a18-segment-merge-tiktok/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -4365,6 +4401,334 @@ export const GeneratedVideoCompositions: React.FC = () => (
           fps={30}
           durationInFrames={382}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Shorts">
+        <Composition
+          id="Video-012-reddit-search-p01-a01-what-is-opensearch"
+          component={Animation368P01A01WhatIsOpensearch}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1050}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a02-tail-latency"
+          component={Animation369P01A02TailLatency}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={960}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a03-missing-post"
+          component={Animation370P01A03MissingPost}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={944}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a04-postgres-top"
+          component={Animation371P01A04PostgresTop}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1238}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a05-stop-words"
+          component={Animation372P01A05StopWords}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={612}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a06-search-family"
+          component={Animation373P01A06SearchFamily}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1324}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a07-reddit-hot"
+          component={Animation374P01A07RedditHot}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={921}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a08-vote-rewrite"
+          component={Animation375P01A08VoteRewrite}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={773}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a09-query-fetch"
+          component={Animation376P01A09QueryFetch}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1007}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a10-disk-budget"
+          component={Animation377P01A10DiskBudget}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={767}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a11-inverted-index"
+          component={Animation378P01A11InvertedIndex}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={922}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a12-cache-stampede"
+          component={Animation379P01A12CacheStampede}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={975}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a13-private-community"
+          component={Animation380P01A13PrivateCommunity}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1150}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a14-field-storage"
+          component={Animation381P01A14FieldStorage}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1357}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a15-shard-copies"
+          component={Animation382P01A15ShardCopies}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1331}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a16-vector-search"
+          component={Animation383P01A16VectorSearch}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={651}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a17-quarter-search"
+          component={Animation384P01A17QuarterSearch}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={812}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a18-segment-merge"
+          component={Animation385P01A18SegmentMerge}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1274}
+          defaultProps={{}}
+        />
+      </Folder>
+      <Folder name="TikTok">
+        <Composition
+          id="Video-012-reddit-search-p01-a01-what-is-opensearch-tiktok"
+          component={Animation386P01A01WhatIsOpensearchTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1050}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a02-tail-latency-tiktok"
+          component={Animation387P01A02TailLatencyTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={960}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a03-missing-post-tiktok"
+          component={Animation388P01A03MissingPostTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={944}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a04-postgres-top-tiktok"
+          component={Animation389P01A04PostgresTopTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1238}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a05-stop-words-tiktok"
+          component={Animation390P01A05StopWordsTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={612}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a06-search-family-tiktok"
+          component={Animation391P01A06SearchFamilyTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1324}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a07-reddit-hot-tiktok"
+          component={Animation392P01A07RedditHotTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={921}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a08-vote-rewrite-tiktok"
+          component={Animation393P01A08VoteRewriteTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={773}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a09-query-fetch-tiktok"
+          component={Animation394P01A09QueryFetchTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1007}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a10-disk-budget-tiktok"
+          component={Animation395P01A10DiskBudgetTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={767}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a11-inverted-index-tiktok"
+          component={Animation396P01A11InvertedIndexTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={922}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a12-cache-stampede-tiktok"
+          component={Animation397P01A12CacheStampedeTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={975}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a13-private-community-tiktok"
+          component={Animation398P01A13PrivateCommunityTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1150}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a14-field-storage-tiktok"
+          component={Animation399P01A14FieldStorageTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1357}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a15-shard-copies-tiktok"
+          component={Animation400P01A15ShardCopiesTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1331}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a16-vector-search-tiktok"
+          component={Animation401P01A16VectorSearchTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={651}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a17-quarter-search-tiktok"
+          component={Animation402P01A17QuarterSearchTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={812}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-012-reddit-search-p01-a18-segment-merge-tiktok"
+          component={Animation403P01A18SegmentMergeTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1274}
+          defaultProps={{}}
         />
       </Folder>
       <Composition

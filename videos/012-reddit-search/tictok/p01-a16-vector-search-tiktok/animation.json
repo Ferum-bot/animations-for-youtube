@@ -1,0 +1,12 @@
+{
+  "id": "p01-a16-vector-search-tiktok",
+  "part": 1,
+  "order": 16,
+  "title": "Поиск без общих слов",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 21700,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

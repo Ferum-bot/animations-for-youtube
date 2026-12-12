@@ -12,3 +12,4 @@ export type {ChapterDividerProps, ChapterTitle, SourceRect} from './types';
 export {CodeEditor, editorLayout, type CodeLine} from './code-editor/CodeEditor';
 export {codeTheme} from './code-editor/code-theme';
 export {tokenizeCodeLine, type CodeLanguage} from './code-editor/code-syntax';
+export {PresenterShort, type PresenterShortProps, type VerticalStory, type BoardProps, type Platform} from './vertical/PresenterShort';

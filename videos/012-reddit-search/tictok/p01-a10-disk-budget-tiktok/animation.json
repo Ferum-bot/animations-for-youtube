@@ -1,0 +1,12 @@
+{
+  "id": "p01-a10-disk-budget-tiktok",
+  "part": 1,
+  "order": 10,
+  "title": "Сколько места занимают 2,5 млрд постов?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 25567,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

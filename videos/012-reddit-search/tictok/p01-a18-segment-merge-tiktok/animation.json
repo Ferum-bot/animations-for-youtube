@@ -1,0 +1,12 @@
+{
+  "id": "p01-a18-segment-merge-tiktok",
+  "part": 1,
+  "order": 18,
+  "title": "Что внутри одного шарда OpenSearch?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 42467,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

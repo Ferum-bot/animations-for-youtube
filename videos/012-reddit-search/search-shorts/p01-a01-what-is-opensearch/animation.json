@@ -1,0 +1,12 @@
+{
+  "id": "p01-a01-what-is-opensearch",
+  "part": 1,
+  "order": 1,
+  "title": "Что такое OpenSearch? На примере одного поста",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 35000,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

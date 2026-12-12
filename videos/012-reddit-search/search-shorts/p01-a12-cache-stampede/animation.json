@@ -1,0 +1,12 @@
+{
+  "id": "p01-a12-cache-stampede",
+  "part": 1,
+  "order": 12,
+  "title": "Тысяча промахов в кеше",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 32500,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

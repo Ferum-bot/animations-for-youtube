@@ -1,0 +1,12 @@
+{
+  "id": "p01-a15-shard-copies-tiktok",
+  "part": 1,
+  "order": 15,
+  "title": "Восемь шардов. Сколько копий поста?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 44367,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

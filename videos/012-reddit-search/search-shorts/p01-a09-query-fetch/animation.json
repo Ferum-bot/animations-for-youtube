@@ -1,0 +1,12 @@
+{
+  "id": "p01-a09-query-fetch",
+  "part": 1,
+  "order": 9,
+  "title": "Как собрать топ-25 из восьми шардов?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 33567,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

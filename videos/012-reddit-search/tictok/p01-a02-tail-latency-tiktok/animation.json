@@ -1,0 +1,12 @@
+{
+  "id": "p01-a02-tail-latency-tiktok",
+  "part": 1,
+  "order": 2,
+  "title": "Почему тормозят 63% запросов?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 32000,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}
