@@ -2,5 +2,13 @@
   "p01-a02-riemann-hypothesis-start": 174667,
   "p01-a04-riemann-papers-start": 192467,
   "p01-a09-riemann-method-start": 255600,
-  "p01-a16-lean-proof-start": 407000
+  "p01-a16-lean-proof-start": 407000,
+  "p01-a19-lean-verification-start": 456000,
+  "p02-a20-chinchilla-start": 678133,
+  "p02-a24-cross-entropy-start": 753967,
+  "p02-a27-shannon-start": 826767,
+  "p02-a31-truthfulqa-start": 889500,
+  "p02-a36-fine-tuning-start": 1004433,
+  "p03-a39-gigo-start": 1054667,
+  "p03-a44-ai-demos-start": 1185633
 }

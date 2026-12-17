@@ -1,0 +1,13 @@
+{
+  "id": "p03-a44-ai-demos",
+  "part": 3,
+  "order": 44,
+  "title": "Демонстрации ИИ — видео, 3D и презентации",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 7233,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

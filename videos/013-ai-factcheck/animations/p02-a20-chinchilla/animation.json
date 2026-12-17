@@ -1,0 +1,13 @@
+{
+  "id": "p02-a20-chinchilla",
+  "part": 2,
+  "order": 20,
+  "title": "Chinchilla — что остаётся при масштабировании",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 75833,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

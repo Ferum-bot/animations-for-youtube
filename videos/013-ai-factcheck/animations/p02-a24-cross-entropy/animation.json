@@ -1,0 +1,13 @@
+{
+  "id": "p02-a24-cross-entropy",
+  "part": 2,
+  "order": 24,
+  "title": "Предсказание токена и кросс-энтропия",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 72800,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

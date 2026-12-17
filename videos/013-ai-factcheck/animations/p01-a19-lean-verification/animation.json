@@ -1,0 +1,13 @@
+{
+  "id": "p01-a19-lean-verification",
+  "part": 1,
+  "order": 19,
+  "title": "Что проверяет Lean — от формулировки до правил премии Клэя",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 214300,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

@@ -30,5 +30,69 @@
     "offsetMs": 0,
     "durationMs": 49000,
     "props": {}
+  },
+  {
+    "id": "show-p01-a19-lean-verification",
+    "animation": "p01-a19-lean-verification",
+    "anchor": "p01-a19-lean-verification-start",
+    "offsetMs": 0,
+    "durationMs": 214300,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a20-chinchilla",
+    "animation": "p02-a20-chinchilla",
+    "anchor": "p02-a20-chinchilla-start",
+    "offsetMs": 0,
+    "durationMs": 75833,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a24-cross-entropy",
+    "animation": "p02-a24-cross-entropy",
+    "anchor": "p02-a24-cross-entropy-start",
+    "offsetMs": 0,
+    "durationMs": 72800,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a27-shannon",
+    "animation": "p02-a27-shannon",
+    "anchor": "p02-a27-shannon-start",
+    "offsetMs": 0,
+    "durationMs": 62733,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a31-truthfulqa",
+    "animation": "p02-a31-truthfulqa",
+    "anchor": "p02-a31-truthfulqa-start",
+    "offsetMs": 0,
+    "durationMs": 68733,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a36-fine-tuning",
+    "animation": "p02-a36-fine-tuning",
+    "anchor": "p02-a36-fine-tuning-start",
+    "offsetMs": 0,
+    "durationMs": 59000,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a39-gigo",
+    "animation": "p03-a39-gigo",
+    "anchor": "p03-a39-gigo-start",
+    "offsetMs": 0,
+    "durationMs": 68833,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a44-ai-demos",
+    "animation": "p03-a44-ai-demos",
+    "anchor": "p03-a44-ai-demos-start",
+    "offsetMs": 0,
+    "durationMs": 7233,
+    "props": {}
   }
 ]

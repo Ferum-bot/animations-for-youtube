@@ -411,6 +411,14 @@ import Animation404P01A02RiemannHypothesis from '../../../../videos/013-ai-factc
 import Animation405P01A04RiemannPapers from '../../../../videos/013-ai-factcheck/animations/p01-a04-riemann-papers/Composition';
 import Animation406P01A09RiemannMethod from '../../../../videos/013-ai-factcheck/animations/p01-a09-riemann-method/Composition';
 import Animation407P01A16LeanProof from '../../../../videos/013-ai-factcheck/animations/p01-a16-lean-proof/Composition';
+import Animation408P01A19LeanVerification from '../../../../videos/013-ai-factcheck/animations/p01-a19-lean-verification/Composition';
+import Animation409P02A20Chinchilla from '../../../../videos/013-ai-factcheck/animations/p02-a20-chinchilla/Composition';
+import Animation410P02A24CrossEntropy from '../../../../videos/013-ai-factcheck/animations/p02-a24-cross-entropy/Composition';
+import Animation411P02A27Shannon from '../../../../videos/013-ai-factcheck/animations/p02-a27-shannon/Composition';
+import Animation412P02A31Truthfulqa from '../../../../videos/013-ai-factcheck/animations/p02-a31-truthfulqa/Composition';
+import Animation413P02A36FineTuning from '../../../../videos/013-ai-factcheck/animations/p02-a36-fine-tuning/Composition';
+import Animation414P03A39Gigo from '../../../../videos/013-ai-factcheck/animations/p03-a39-gigo/Composition';
+import Animation415P03A44AiDemos from '../../../../videos/013-ai-factcheck/animations/p03-a44-ai-demos/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -811,14 +819,22 @@ const V013AiFactcheckComponents: Record<string, TimelineComponent> = {
   "p01-a04-riemann-papers": Animation405P01A04RiemannPapers,
   "p01-a09-riemann-method": Animation406P01A09RiemannMethod,
   "p01-a16-lean-proof": Animation407P01A16LeanProof,
+  "p01-a19-lean-verification": Animation408P01A19LeanVerification,
+  "p02-a20-chinchilla": Animation409P02A20Chinchilla,
+  "p02-a24-cross-entropy": Animation410P02A24CrossEntropy,
+  "p02-a27-shannon": Animation411P02A27Shannon,
+  "p02-a31-truthfulqa": Animation412P02A31Truthfulqa,
+  "p02-a36-fine-tuning": Animation413P02A36FineTuning,
+  "p03-a39-gigo": Animation414P03A39Gigo,
+  "p03-a44-ai-demos": Animation415P03A44AiDemos,
 };
 
 const V013AiFactcheckOverlay: React.FC = () => (
   <TimelineOverlay
-    anchors={{"p01-a02-riemann-hypothesis-start":174667,"p01-a04-riemann-papers-start":192467,"p01-a09-riemann-method-start":255600,"p01-a16-lean-proof-start":407000}}
+    anchors={{"p01-a02-riemann-hypothesis-start":174667,"p01-a04-riemann-papers-start":192467,"p01-a09-riemann-method-start":255600,"p01-a16-lean-proof-start":407000,"p01-a19-lean-verification-start":456000,"p02-a20-chinchilla-start":678133,"p02-a24-cross-entropy-start":753967,"p02-a27-shannon-start":826767,"p02-a31-truthfulqa-start":889500,"p02-a36-fine-tuning-start":1004433,"p03-a39-gigo-start":1054667,"p03-a44-ai-demos-start":1185633}}
     audio={null}
     components={V013AiFactcheckComponents}
-    timeline={[{"id":"show-p01-a02-riemann-hypothesis","animation":"p01-a02-riemann-hypothesis","anchor":"p01-a02-riemann-hypothesis-start","offsetMs":0,"durationMs":17800,"props":{}},{"id":"show-p01-a04-riemann-papers","animation":"p01-a04-riemann-papers","anchor":"p01-a04-riemann-papers-start","offsetMs":0,"durationMs":39333,"props":{}},{"id":"show-p01-a09-riemann-method","animation":"p01-a09-riemann-method","anchor":"p01-a09-riemann-method-start","offsetMs":0,"durationMs":91000,"props":{}},{"id":"show-p01-a16-lean-proof","animation":"p01-a16-lean-proof","anchor":"p01-a16-lean-proof-start","offsetMs":0,"durationMs":49000,"props":{}}]}
+    timeline={[{"id":"show-p01-a02-riemann-hypothesis","animation":"p01-a02-riemann-hypothesis","anchor":"p01-a02-riemann-hypothesis-start","offsetMs":0,"durationMs":17800,"props":{}},{"id":"show-p01-a04-riemann-papers","animation":"p01-a04-riemann-papers","anchor":"p01-a04-riemann-papers-start","offsetMs":0,"durationMs":39333,"props":{}},{"id":"show-p01-a09-riemann-method","animation":"p01-a09-riemann-method","anchor":"p01-a09-riemann-method-start","offsetMs":0,"durationMs":91000,"props":{}},{"id":"show-p01-a16-lean-proof","animation":"p01-a16-lean-proof","anchor":"p01-a16-lean-proof-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p01-a19-lean-verification","animation":"p01-a19-lean-verification","anchor":"p01-a19-lean-verification-start","offsetMs":0,"durationMs":214300,"props":{}},{"id":"show-p02-a20-chinchilla","animation":"p02-a20-chinchilla","anchor":"p02-a20-chinchilla-start","offsetMs":0,"durationMs":75833,"props":{}},{"id":"show-p02-a24-cross-entropy","animation":"p02-a24-cross-entropy","anchor":"p02-a24-cross-entropy-start","offsetMs":0,"durationMs":72800,"props":{}},{"id":"show-p02-a27-shannon","animation":"p02-a27-shannon","anchor":"p02-a27-shannon-start","offsetMs":0,"durationMs":62733,"props":{}},{"id":"show-p02-a31-truthfulqa","animation":"p02-a31-truthfulqa","anchor":"p02-a31-truthfulqa-start","offsetMs":0,"durationMs":68733,"props":{}},{"id":"show-p02-a36-fine-tuning","animation":"p02-a36-fine-tuning","anchor":"p02-a36-fine-tuning-start","offsetMs":0,"durationMs":59000,"props":{}},{"id":"show-p03-a39-gigo","animation":"p03-a39-gigo","anchor":"p03-a39-gigo-start","offsetMs":0,"durationMs":68833,"props":{}},{"id":"show-p03-a44-ai-demos","animation":"p03-a44-ai-demos","anchor":"p03-a44-ai-demos-start","offsetMs":0,"durationMs":7233,"props":{}}]}
   />
 );
 
@@ -4796,6 +4812,82 @@ export const GeneratedVideoCompositions: React.FC = () => (
           height={1440}
           fps={30}
           durationInFrames={1470}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a19-lean-verification"
+          component={Animation408P01A19LeanVerification}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={6429}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-02">
+        <Composition
+          id="Video-013-ai-factcheck-p02-a20-chinchilla"
+          component={Animation409P02A20Chinchilla}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2275}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p02-a24-cross-entropy"
+          component={Animation410P02A24CrossEntropy}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2184}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p02-a27-shannon"
+          component={Animation411P02A27Shannon}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1882}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p02-a31-truthfulqa"
+          component={Animation412P02A31Truthfulqa}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2062}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p02-a36-fine-tuning"
+          component={Animation413P02A36FineTuning}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1770}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-03">
+        <Composition
+          id="Video-013-ai-factcheck-p03-a39-gigo"
+          component={Animation414P03A39Gigo}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2065}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p03-a44-ai-demos"
+          component={Animation415P03A44AiDemos}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={217}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
         />
       </Folder>

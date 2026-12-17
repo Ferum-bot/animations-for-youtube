@@ -1,0 +1,13 @@
+{
+  "id": "p03-a39-gigo",
+  "part": 3,
+  "order": 39,
+  "title": "GIGO — Бэббидж и Ида Хус",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 68833,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

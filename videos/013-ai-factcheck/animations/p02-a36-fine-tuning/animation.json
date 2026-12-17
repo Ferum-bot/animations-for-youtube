@@ -1,0 +1,13 @@
+{
+  "id": "p02-a36-fine-tuning",
+  "part": 2,
+  "order": 36,
+  "title": "DeepSeek-Coder и Code Llama",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 59000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

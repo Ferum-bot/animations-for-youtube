@@ -1,0 +1,13 @@
+{
+  "id": "p02-a31-truthfulqa",
+  "part": 2,
+  "order": 31,
+  "title": "TruthfulQA и редкие знания",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 68733,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}
