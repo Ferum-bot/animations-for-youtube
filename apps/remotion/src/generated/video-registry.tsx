@@ -407,6 +407,10 @@ import Animation400P01A15ShardCopiesTiktok from '../../../../videos/012-reddit-s
 import Animation401P01A16VectorSearchTiktok from '../../../../videos/012-reddit-search/tictok/p01-a16-vector-search-tiktok/Composition';
 import Animation402P01A17QuarterSearchTiktok from '../../../../videos/012-reddit-search/tictok/p01-a17-quarter-search-tiktok/Composition';
 import Animation403P01A18SegmentMergeTiktok from '../../../../videos/012-reddit-search/tictok/p01-a18-segment-merge-tiktok/Composition';
+import Animation404P01A02RiemannHypothesis from '../../../../videos/013-ai-factcheck/animations/p01-a02-riemann-hypothesis/Composition';
+import Animation405P01A04RiemannPapers from '../../../../videos/013-ai-factcheck/animations/p01-a04-riemann-papers/Composition';
+import Animation406P01A09RiemannMethod from '../../../../videos/013-ai-factcheck/animations/p01-a09-riemann-method/Composition';
+import Animation407P01A16LeanProof from '../../../../videos/013-ai-factcheck/animations/p01-a16-lean-proof/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -799,6 +803,22 @@ const V012RedditSearchOverlay: React.FC = () => (
     audio={null}
     components={V012RedditSearchComponents}
     timeline={[{"id":"show-p01-a01-daily-users","animation":"p01-a01-daily-users","anchor":"p01-a01-daily-users-start","offsetMs":0,"durationMs":6500,"props":{}},{"id":"show-p01-a02-daily-searches","animation":"p01-a02-daily-searches","anchor":"p01-a02-daily-searches-start","offsetMs":0,"durationMs":7000,"props":{}},{"id":"show-p02-a01-search-api","animation":"p02-a01-search-api","anchor":"p02-a01-search-api-start","offsetMs":0,"durationMs":42400,"props":{}},{"id":"show-p03-a01-architecture-sources","animation":"p03-a01-architecture-sources","anchor":"p03-a01-architecture-sources-start","offsetMs":0,"durationMs":5900,"props":{}},{"id":"show-p03-a02-episode-cassandra","animation":"p03-a02-episode-cassandra","anchor":"p03-a02-episode-cassandra-start","offsetMs":0,"durationMs":7800,"props":{}},{"id":"show-p03-a03-episode-twitter","animation":"p03-a03-episode-twitter","anchor":"p03-a03-episode-twitter-start","offsetMs":0,"durationMs":8333,"props":{}},{"id":"show-p03-a04-rank-sql","animation":"p03-a04-rank-sql","anchor":"p03-a04-rank-sql-start","offsetMs":0,"durationMs":9867,"props":{}},{"id":"show-p03-a05-rank-docs","animation":"p03-a05-rank-docs","anchor":"p03-a05-rank-docs-start","offsetMs":0,"durationMs":7100,"props":{}},{"id":"show-p04-a01-engine-server","animation":"p04-a01-engine-server","anchor":"p04-a01-engine-server-start","offsetMs":0,"durationMs":158233,"props":{}},{"id":"show-p04-a02-engine-lookup","animation":"p04-a02-engine-lookup","anchor":"p04-a02-engine-lookup-start","offsetMs":0,"durationMs":110133,"props":{}},{"id":"show-p04-a03-engine-segment","animation":"p04-a03-engine-segment","anchor":"p04-a03-engine-segment-start","offsetMs":0,"durationMs":196500,"props":{}},{"id":"show-p04-a04-engine-cluster","animation":"p04-a04-engine-cluster","anchor":"p04-a04-engine-cluster-start","offsetMs":0,"durationMs":202967,"props":{}},{"id":"show-p04-a05-engine-routing","animation":"p04-a05-engine-routing","anchor":"p04-a05-engine-routing-start","offsetMs":0,"durationMs":169033,"props":{}},{"id":"show-p05-a01-reddit-hot","animation":"p05-a01-reddit-hot","anchor":"p05-a01-reddit-hot-start","offsetMs":0,"durationMs":36133,"props":{}},{"id":"show-p05-a02-opensearch-mapping","animation":"p05-a02-opensearch-mapping","anchor":"p05-a02-opensearch-mapping-start","offsetMs":0,"durationMs":97367,"props":{}},{"id":"show-p06-a01-quarter-planner","animation":"p06-a01-quarter-planner","anchor":"p06-a01-quarter-planner-start","offsetMs":0,"durationMs":36467,"props":{}},{"id":"show-p07-a01-query-ranking","animation":"p07-a01-query-ranking","anchor":"p07-a01-query-ranking-start","offsetMs":0,"durationMs":101000,"props":{}},{"id":"show-p08-a01-freshness-budget","animation":"p08-a01-freshness-budget","anchor":"p08-a01-freshness-budget-start","offsetMs":0,"durationMs":25500,"props":{}},{"id":"show-p09-a01-opensearch-guardrails","animation":"p09-a01-opensearch-guardrails","anchor":"p09-a01-opensearch-guardrails-start","offsetMs":0,"durationMs":12733,"props":{}},{"id":"show-p07-a02-text-analyzer","animation":"p07-a02-text-analyzer","anchor":"p07-a02-text-analyzer-start","offsetMs":0,"durationMs":80000,"props":{}}]}
+  />
+);
+
+const V013AiFactcheckComponents: Record<string, TimelineComponent> = {
+  "p01-a02-riemann-hypothesis": Animation404P01A02RiemannHypothesis,
+  "p01-a04-riemann-papers": Animation405P01A04RiemannPapers,
+  "p01-a09-riemann-method": Animation406P01A09RiemannMethod,
+  "p01-a16-lean-proof": Animation407P01A16LeanProof,
+};
+
+const V013AiFactcheckOverlay: React.FC = () => (
+  <TimelineOverlay
+    anchors={{"p01-a02-riemann-hypothesis-start":174667,"p01-a04-riemann-papers-start":192467,"p01-a09-riemann-method-start":255600,"p01-a16-lean-proof-start":407000}}
+    audio={null}
+    components={V013AiFactcheckComponents}
+    timeline={[{"id":"show-p01-a02-riemann-hypothesis","animation":"p01-a02-riemann-hypothesis","anchor":"p01-a02-riemann-hypothesis-start","offsetMs":0,"durationMs":17800,"props":{}},{"id":"show-p01-a04-riemann-papers","animation":"p01-a04-riemann-papers","anchor":"p01-a04-riemann-papers-start","offsetMs":0,"durationMs":39333,"props":{}},{"id":"show-p01-a09-riemann-method","animation":"p01-a09-riemann-method","anchor":"p01-a09-riemann-method-start","offsetMs":0,"durationMs":91000,"props":{}},{"id":"show-p01-a16-lean-proof","animation":"p01-a16-lean-proof","anchor":"p01-a16-lean-proof-start","offsetMs":0,"durationMs":49000,"props":{}}]}
   />
 );
 
@@ -4738,6 +4758,54 @@ export const GeneratedVideoCompositions: React.FC = () => (
         height={1440}
         fps={30}
         durationInFrames={130541}
+      />
+    </Folder>
+    <Folder name="V-013-ai-factcheck">
+      <Folder name="P-01">
+        <Composition
+          id="Video-013-ai-factcheck-p01-a02-riemann-hypothesis"
+          component={Animation404P01A02RiemannHypothesis}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={534}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a04-riemann-papers"
+          component={Animation405P01A04RiemannPapers}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1180}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a09-riemann-method"
+          component={Animation406P01A09RiemannMethod}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2730}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a16-lean-proof"
+          component={Animation407P01A16LeanProof}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1470}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Composition
+        id="Video-013-ai-factcheck-Overlay"
+        component={V013AiFactcheckOverlay}
+        width={2560}
+        height={1440}
+        fps={30}
+        durationInFrames={43160}
       />
     </Folder>
   </>

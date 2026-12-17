@@ -1,0 +1,13 @@
+{
+  "id": "p01-a04-riemann-papers",
+  "part": 1,
+  "order": 4,
+  "title": "Гипотеза Римана — статьи, реакции и записка Альпёге",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 39333,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

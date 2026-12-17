@@ -1,0 +1,13 @@
+{
+  "id": "p01-a09-riemann-method",
+  "part": 1,
+  "order": 9,
+  "title": "Как работали Claude и Левент Альпёге",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 91000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "p01-a16-lean-proof",
+  "part": 1,
+  "order": 16,
+  "title": "Где доказательство — от сноски к исходному коду Lean",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 49000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

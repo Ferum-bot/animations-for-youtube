@@ -1,0 +1,13 @@
+{
+  "id": "p01-a02-riemann-hypothesis",
+  "part": 1,
+  "order": 2,
+  "title": "Гипотеза Римана — рукопись и формулировка",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 17800,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}
