@@ -1,0 +1,20 @@
+[
+  {
+    "timelineMs": 702333,
+    "source": "IMG_0591.MOV",
+    "sourceMs": 45900,
+    "lengthMs": 31133
+  },
+  {
+    "timelineMs": 733467,
+    "source": "IMG_0591.MOV",
+    "sourceMs": 82533,
+    "lengthMs": 6467
+  },
+  {
+    "timelineMs": 739933,
+    "source": "IMG_0591.MOV",
+    "sourceMs": 93867,
+    "lengthMs": 6167
+  }
+]

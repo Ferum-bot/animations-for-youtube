@@ -419,6 +419,38 @@ import Animation412P02A31Truthfulqa from '../../../../videos/013-ai-factcheck/an
 import Animation413P02A36FineTuning from '../../../../videos/013-ai-factcheck/animations/p02-a36-fine-tuning/Composition';
 import Animation414P03A39Gigo from '../../../../videos/013-ai-factcheck/animations/p03-a39-gigo/Composition';
 import Animation415P03A44AiDemos from '../../../../videos/013-ai-factcheck/animations/p03-a44-ai-demos/Composition';
+import Animation416P01A01AiBill from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a01-ai-bill/Composition';
+import Animation417P01A02Claude650 from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a02-claude-650/Composition';
+import Animation418P01A03Echo from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a03-echo/Composition';
+import Animation419P01A04Github from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a04-github/Composition';
+import Animation420P01A05Proof from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a05-proof/Composition';
+import Animation421P01A06Demos from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a06-demos/Composition';
+import Animation422P01A07Developers from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a07-developers/Composition';
+import Animation423P01A08Truth from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a08-truth/Composition';
+import Animation424P01A09Infinity from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a09-infinity/Composition';
+import Animation425P01A10Mathematician from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a10-mathematician/Composition';
+import Animation426P01A11Kernel from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a11-kernel/Composition';
+import Animation427P01A12Tokens from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a12-tokens/Composition';
+import Animation428P01A13Babbage from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a13-babbage/Composition';
+import Animation429P01A14Shannon from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a14-shannon/Composition';
+import Animation430P01A15Logic from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a15-logic/Composition';
+import Animation431P01A16History from '../../../../videos/013-ai-factcheck/ai-shorts/p01-a16-history/Composition';
+import Animation432P01A01AiBillTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a01-ai-bill-tiktok/Composition';
+import Animation433P01A02Claude650Tiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a02-claude-650-tiktok/Composition';
+import Animation434P01A03EchoTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a03-echo-tiktok/Composition';
+import Animation435P01A04GithubTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a04-github-tiktok/Composition';
+import Animation436P01A05ProofTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a05-proof-tiktok/Composition';
+import Animation437P01A06DemosTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a06-demos-tiktok/Composition';
+import Animation438P01A07DevelopersTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a07-developers-tiktok/Composition';
+import Animation439P01A08TruthTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a08-truth-tiktok/Composition';
+import Animation440P01A09InfinityTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a09-infinity-tiktok/Composition';
+import Animation441P01A10MathematicianTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a10-mathematician-tiktok/Composition';
+import Animation442P01A11KernelTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a11-kernel-tiktok/Composition';
+import Animation443P01A12TokensTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a12-tokens-tiktok/Composition';
+import Animation444P01A13BabbageTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a13-babbage-tiktok/Composition';
+import Animation445P01A14ShannonTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a14-shannon-tiktok/Composition';
+import Animation446P01A15LogicTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a15-logic-tiktok/Composition';
+import Animation447P01A16HistoryTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a16-history-tiktok/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -4889,6 +4921,298 @@ export const GeneratedVideoCompositions: React.FC = () => (
           fps={30}
           durationInFrames={217}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Shorts">
+        <Composition
+          id="Video-013-ai-factcheck-p01-a01-ai-bill"
+          component={Animation416P01A01AiBill}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1227}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a02-claude-650"
+          component={Animation417P01A02Claude650}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={953}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a03-echo"
+          component={Animation418P01A03Echo}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1090}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a04-github"
+          component={Animation419P01A04Github}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1480}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a05-proof"
+          component={Animation420P01A05Proof}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1105}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a06-demos"
+          component={Animation421P01A06Demos}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={556}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a07-developers"
+          component={Animation422P01A07Developers}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={879}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a08-truth"
+          component={Animation423P01A08Truth}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1236}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a09-infinity"
+          component={Animation424P01A09Infinity}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1433}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a10-mathematician"
+          component={Animation425P01A10Mathematician}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1428}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a11-kernel"
+          component={Animation426P01A11Kernel}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1266}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a12-tokens"
+          component={Animation427P01A12Tokens}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1194}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a13-babbage"
+          component={Animation428P01A13Babbage}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1488}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a14-shannon"
+          component={Animation429P01A14Shannon}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1290}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a15-logic"
+          component={Animation430P01A15Logic}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={912}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a16-history"
+          component={Animation431P01A16History}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1416}
+          defaultProps={{}}
+        />
+      </Folder>
+      <Folder name="TikTok">
+        <Composition
+          id="Video-013-ai-factcheck-p01-a01-ai-bill-tiktok"
+          component={Animation432P01A01AiBillTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1227}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a02-claude-650-tiktok"
+          component={Animation433P01A02Claude650Tiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={953}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a03-echo-tiktok"
+          component={Animation434P01A03EchoTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1090}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a04-github-tiktok"
+          component={Animation435P01A04GithubTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1480}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a05-proof-tiktok"
+          component={Animation436P01A05ProofTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1105}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a06-demos-tiktok"
+          component={Animation437P01A06DemosTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={556}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a07-developers-tiktok"
+          component={Animation438P01A07DevelopersTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={879}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a08-truth-tiktok"
+          component={Animation439P01A08TruthTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1236}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a09-infinity-tiktok"
+          component={Animation440P01A09InfinityTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1433}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a10-mathematician-tiktok"
+          component={Animation441P01A10MathematicianTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1428}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a11-kernel-tiktok"
+          component={Animation442P01A11KernelTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1266}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a12-tokens-tiktok"
+          component={Animation443P01A12TokensTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1194}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a13-babbage-tiktok"
+          component={Animation444P01A13BabbageTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1488}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a14-shannon-tiktok"
+          component={Animation445P01A14ShannonTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1290}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a15-logic-tiktok"
+          component={Animation446P01A15LogicTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={912}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-013-ai-factcheck-p01-a16-history-tiktok"
+          component={Animation447P01A16HistoryTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1416}
+          defaultProps={{}}
         />
       </Folder>
       <Composition

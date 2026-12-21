@@ -6,11 +6,13 @@ import type {Platform} from './PresenterShort';
 export type EpisodeCover = {
   readonly image: string;
   readonly title: string;
+  readonly series?: string | null;
   readonly imageStyle?: React.CSSProperties;
 };
 
 export function EpisodeEndCard({platform, elapsed, cover}: {platform: Platform; elapsed: number; cover: EpisodeCover}) {
   const youtube = platform === 'shorts';
+  const series = cover.series === undefined ? 'System Design' : cover.series;
   const phase = Math.max(0, elapsed - 350) / 1800;
   const breath = (1 - Math.cos(2 * Math.PI * phase)) / 2;
   return <div style={{position:'absolute', top:415, left:youtube ? 69 : 54, width:youtube ? 866 : 810,
@@ -23,7 +25,9 @@ export function EpisodeEndCard({platform, elapsed, cover}: {platform: Platform; 
         <Img src={staticFile(cover.image)}
           style={cover.imageStyle ?? {width:'100%',height:'100%',objectFit:'cover'}}/>
       </div>
-      <div style={{fontSize:55,fontWeight:800,lineHeight:1.16,marginTop:35}}>System Design —<br/>{cover.title}</div>
+      <div style={{fontSize:55,fontWeight:800,lineHeight:1.16,marginTop:35}}>
+        {series && <>{series} —<br/></>}{cover.title}
+      </div>
     </div>
     {youtube ? <div style={{display:'flex',alignItems:'center',gap:24,width:'max-content',
       marginTop:48,color:'#155f9f',fontSize:54,fontWeight:700,lineHeight:1.12,

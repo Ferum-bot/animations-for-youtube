@@ -1,0 +1,12 @@
+{
+  "id": "p01-a14-shannon-tiktok",
+  "part": 1,
+  "order": 14,
+  "title": "Угадай следующую букву",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 43000,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

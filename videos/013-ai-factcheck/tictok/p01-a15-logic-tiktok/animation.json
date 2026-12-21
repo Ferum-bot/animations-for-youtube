@@ -1,0 +1,12 @@
+{
+  "id": "p01-a15-logic-tiktok",
+  "part": 1,
+  "order": 15,
+  "title": "Доказали не то утверждение",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 30400,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

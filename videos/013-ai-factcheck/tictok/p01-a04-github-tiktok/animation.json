@@ -1,0 +1,12 @@
+{
+  "id": "p01-a04-github-tiktok",
+  "part": 1,
+  "order": 4,
+  "title": "Чего нет на GitHub?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 49333,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

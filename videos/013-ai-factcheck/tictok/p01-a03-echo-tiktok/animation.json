@@ -1,0 +1,12 @@
+{
+  "id": "p01-a03-echo-tiktok",
+  "part": 1,
+  "order": 3,
+  "title": "ИИ подтвердил мою правоту?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 36333,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

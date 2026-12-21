@@ -1,0 +1,12 @@
+{
+  "id": "p01-a08-truth-tiktok",
+  "part": 1,
+  "order": 8,
+  "title": "Чем больше модель, тем правдивее?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 41200,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

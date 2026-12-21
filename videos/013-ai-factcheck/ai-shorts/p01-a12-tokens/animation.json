@@ -1,0 +1,12 @@
+{
+  "id": "p01-a12-tokens",
+  "part": 1,
+  "order": 12,
+  "title": "В тысячу раз меньше токенов",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 39800,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

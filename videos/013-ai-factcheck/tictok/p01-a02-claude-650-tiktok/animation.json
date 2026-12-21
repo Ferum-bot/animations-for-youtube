@@ -1,0 +1,12 @@
+{
+  "id": "p01-a02-claude-650-tiktok",
+  "part": 1,
+  "order": 2,
+  "title": "Claude перебрал 650 идей",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 31767,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

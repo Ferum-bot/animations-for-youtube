@@ -1,0 +1,12 @@
+{
+  "id": "p01-a01-ai-bill",
+  "part": 1,
+  "order": 1,
+  "title": "50 тысяч рублей в месяц на ИИ",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 40900,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}
