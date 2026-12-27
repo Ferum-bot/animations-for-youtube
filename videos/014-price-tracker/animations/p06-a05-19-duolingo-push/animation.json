@@ -1,0 +1,14 @@
+{
+  "id": "p06-a05-19-duolingo-push",
+  "part": 6,
+  "order": 5,
+  "title": "Duolingo — 4 миллиона push-уведомлений",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 19000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-3"
+}

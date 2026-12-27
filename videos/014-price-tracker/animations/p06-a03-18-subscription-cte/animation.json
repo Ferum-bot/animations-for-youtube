@@ -1,0 +1,14 @@
+{
+  "id": "p06-a03-18-subscription-cte",
+  "part": 6,
+  "order": 3,
+  "title": "Атомарная обработка подписок",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 53000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-3"
+}

@@ -158,5 +158,61 @@
     "offsetMs": 0,
     "durationMs": 32000,
     "props": {}
+  },
+  {
+    "id": "show-p06-a01-16-transactional-outbox",
+    "animation": "p06-a01-16-transactional-outbox",
+    "anchor": "p06-a01-16-transactional-outbox-start",
+    "offsetMs": 0,
+    "durationMs": 37000,
+    "props": {}
+  },
+  {
+    "id": "show-p06-a02-17-subscription-schema",
+    "animation": "p06-a02-17-subscription-schema",
+    "anchor": "p06-a02-17-subscription-schema-start",
+    "offsetMs": 0,
+    "durationMs": 22000,
+    "props": {}
+  },
+  {
+    "id": "show-p06-a03-18-subscription-cte",
+    "animation": "p06-a03-18-subscription-cte",
+    "anchor": "p06-a03-18-subscription-cte-start",
+    "offsetMs": 0,
+    "durationMs": 53000,
+    "props": {}
+  },
+  {
+    "id": "show-p06-a04-34-subscription-rearm",
+    "animation": "p06-a04-34-subscription-rearm",
+    "anchor": "p06-a04-34-subscription-rearm-start",
+    "offsetMs": 0,
+    "durationMs": 23000,
+    "props": {}
+  },
+  {
+    "id": "show-p06-a05-19-duolingo-push",
+    "animation": "p06-a05-19-duolingo-push",
+    "anchor": "p06-a05-19-duolingo-push-start",
+    "offsetMs": 0,
+    "durationMs": 19000,
+    "props": {}
+  },
+  {
+    "id": "show-p07-a01-21-history-storage",
+    "animation": "p07-a01-21-history-storage",
+    "anchor": "p07-a01-21-history-storage-start",
+    "offsetMs": 0,
+    "durationMs": 21000,
+    "props": {}
+  },
+  {
+    "id": "show-p07-a02-22-cassandra-episode",
+    "animation": "p07-a02-22-cassandra-episode",
+    "anchor": "p07-a02-22-cassandra-episode-start",
+    "offsetMs": 0,
+    "durationMs": 8000,
+    "props": {}
   }
 ]

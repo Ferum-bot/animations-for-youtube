@@ -1,0 +1,14 @@
+{
+  "id": "p06-a02-17-subscription-schema",
+  "part": 6,
+  "order": 2,
+  "title": "Подписки, индексы и notifications",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 22000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-3"
+}

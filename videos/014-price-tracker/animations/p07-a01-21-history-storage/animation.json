@@ -1,0 +1,14 @@
+{
+  "id": "p07-a01-21-history-storage",
+  "part": 7,
+  "order": 1,
+  "title": "Объём истории цен за пять лет",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 21000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-4"
+}

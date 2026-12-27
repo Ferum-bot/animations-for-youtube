@@ -18,5 +18,12 @@
   "p04-a11-39-picker-architecture-start": 2237000,
   "p05-a01-14-validator-sql-start": 2313000,
   "p05-a02-15-wilson-score-start": 2385000,
-  "p05-a03-44-independent-votes-start": 2447000
+  "p05-a03-44-independent-votes-start": 2447000,
+  "p06-a01-16-transactional-outbox-start": 2528000,
+  "p06-a02-17-subscription-schema-start": 2606000,
+  "p06-a03-18-subscription-cte-start": 2628000,
+  "p06-a04-34-subscription-rearm-start": 2681000,
+  "p06-a05-19-duolingo-push-start": 2725000,
+  "p07-a01-21-history-storage-start": 2908000,
+  "p07-a02-22-cassandra-episode-start": 3003000
 }

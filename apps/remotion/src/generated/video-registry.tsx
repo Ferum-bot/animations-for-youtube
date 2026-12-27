@@ -471,6 +471,13 @@ import Animation464P04A1139PickerArchitecture from '../../../../videos/014-price
 import Animation465P05A0114ValidatorSql from '../../../../videos/014-price-tracker/animations/p05-a01-14-validator-sql/Composition';
 import Animation466P05A0215WilsonScore from '../../../../videos/014-price-tracker/animations/p05-a02-15-wilson-score/Composition';
 import Animation467P05A0344IndependentVotes from '../../../../videos/014-price-tracker/animations/p05-a03-44-independent-votes/Composition';
+import Animation468P06A0116TransactionalOutbox from '../../../../videos/014-price-tracker/animations/p06-a01-16-transactional-outbox/Composition';
+import Animation469P06A0217SubscriptionSchema from '../../../../videos/014-price-tracker/animations/p06-a02-17-subscription-schema/Composition';
+import Animation470P06A0318SubscriptionCte from '../../../../videos/014-price-tracker/animations/p06-a03-18-subscription-cte/Composition';
+import Animation471P06A0434SubscriptionRearm from '../../../../videos/014-price-tracker/animations/p06-a04-34-subscription-rearm/Composition';
+import Animation472P06A0519DuolingoPush from '../../../../videos/014-price-tracker/animations/p06-a05-19-duolingo-push/Composition';
+import Animation473P07A0121HistoryStorage from '../../../../videos/014-price-tracker/animations/p07-a01-21-history-storage/Composition';
+import Animation474P07A0222CassandraEpisode from '../../../../videos/014-price-tracker/animations/p07-a02-22-cassandra-episode/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -911,14 +918,21 @@ const V014PriceTrackerComponents: Record<string, TimelineComponent> = {
   "p05-a01-14-validator-sql": Animation465P05A0114ValidatorSql,
   "p05-a02-15-wilson-score": Animation466P05A0215WilsonScore,
   "p05-a03-44-independent-votes": Animation467P05A0344IndependentVotes,
+  "p06-a01-16-transactional-outbox": Animation468P06A0116TransactionalOutbox,
+  "p06-a02-17-subscription-schema": Animation469P06A0217SubscriptionSchema,
+  "p06-a03-18-subscription-cte": Animation470P06A0318SubscriptionCte,
+  "p06-a04-34-subscription-rearm": Animation471P06A0434SubscriptionRearm,
+  "p06-a05-19-duolingo-push": Animation472P06A0519DuolingoPush,
+  "p07-a01-21-history-storage": Animation473P07A0121HistoryStorage,
+  "p07-a02-22-cassandra-episode": Animation474P07A0222CassandraEpisode,
 };
 
 const V014PriceTrackerOverlay: React.FC = () => (
   <TimelineOverlay
-    anchors={{"p01-a01-wb-demand-start":174500,"p02-a01-tracker-api-start":904000,"p03-a01-product-tables-start":1474000,"p03-a02-subscription-tables-start":1601000,"p03-a03-subscription-join-start":1623000,"p03-a04-subscription-index-start":1685000,"p04-a01-07-crawl-cost-start":1750000,"p04-a02-31-category-fetcher-start":1814000,"p04-a03-08-amazon-demand-start":1860000,"p04-a04-09-wb-orders-start":1870500,"p04-a05-10-check-tiers-start":1932000,"p04-a06-32-tier-changes-start":2040000,"p04-a07-33-redis-queue-start":2094500,"p04-a08-11-token-bucket-start":2168000,"p04-a09-12-picker-sql-start":2187000,"p04-a10-13-redis-keys-start":2197000,"p04-a11-39-picker-architecture-start":2237000,"p05-a01-14-validator-sql-start":2313000,"p05-a02-15-wilson-score-start":2385000,"p05-a03-44-independent-votes-start":2447000}}
+    anchors={{"p01-a01-wb-demand-start":174500,"p02-a01-tracker-api-start":904000,"p03-a01-product-tables-start":1474000,"p03-a02-subscription-tables-start":1601000,"p03-a03-subscription-join-start":1623000,"p03-a04-subscription-index-start":1685000,"p04-a01-07-crawl-cost-start":1750000,"p04-a02-31-category-fetcher-start":1814000,"p04-a03-08-amazon-demand-start":1860000,"p04-a04-09-wb-orders-start":1870500,"p04-a05-10-check-tiers-start":1932000,"p04-a06-32-tier-changes-start":2040000,"p04-a07-33-redis-queue-start":2094500,"p04-a08-11-token-bucket-start":2168000,"p04-a09-12-picker-sql-start":2187000,"p04-a10-13-redis-keys-start":2197000,"p04-a11-39-picker-architecture-start":2237000,"p05-a01-14-validator-sql-start":2313000,"p05-a02-15-wilson-score-start":2385000,"p05-a03-44-independent-votes-start":2447000,"p06-a01-16-transactional-outbox-start":2528000,"p06-a02-17-subscription-schema-start":2606000,"p06-a03-18-subscription-cte-start":2628000,"p06-a04-34-subscription-rearm-start":2681000,"p06-a05-19-duolingo-push-start":2725000,"p07-a01-21-history-storage-start":2908000,"p07-a02-22-cassandra-episode-start":3003000}}
     audio={null}
     components={V014PriceTrackerComponents}
-    timeline={[{"id":"show-p01-a01-wb-demand","animation":"p01-a01-wb-demand","anchor":"p01-a01-wb-demand-start","offsetMs":0,"durationMs":9000,"props":{}},{"id":"show-p02-a01-tracker-api","animation":"p02-a01-tracker-api","anchor":"p02-a01-tracker-api-start","offsetMs":0,"durationMs":75900,"props":{}},{"id":"show-p03-a01-product-tables","animation":"p03-a01-product-tables","anchor":"p03-a01-product-tables-start","offsetMs":0,"durationMs":65000,"props":{}},{"id":"show-p03-a02-subscription-tables","animation":"p03-a02-subscription-tables","anchor":"p03-a02-subscription-tables-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p03-a03-subscription-join","animation":"p03-a03-subscription-join","anchor":"p03-a03-subscription-join-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p03-a04-subscription-index","animation":"p03-a04-subscription-index","anchor":"p03-a04-subscription-index-start","offsetMs":0,"durationMs":23000,"props":{}},{"id":"show-p04-a01-07-crawl-cost","animation":"p04-a01-07-crawl-cost","anchor":"p04-a01-07-crawl-cost-start","offsetMs":0,"durationMs":26000,"props":{}},{"id":"show-p04-a02-31-category-fetcher","animation":"p04-a02-31-category-fetcher","anchor":"p04-a02-31-category-fetcher-start","offsetMs":0,"durationMs":30000,"props":{}},{"id":"show-p04-a03-08-amazon-demand","animation":"p04-a03-08-amazon-demand","anchor":"p04-a03-08-amazon-demand-start","offsetMs":0,"durationMs":10500,"props":{}},{"id":"show-p04-a04-09-wb-orders","animation":"p04-a04-09-wb-orders","anchor":"p04-a04-09-wb-orders-start","offsetMs":0,"durationMs":11500,"props":{}},{"id":"show-p04-a05-10-check-tiers","animation":"p04-a05-10-check-tiers","anchor":"p04-a05-10-check-tiers-start","offsetMs":0,"durationMs":86000,"props":{}},{"id":"show-p04-a06-32-tier-changes","animation":"p04-a06-32-tier-changes","anchor":"p04-a06-32-tier-changes-start","offsetMs":0,"durationMs":53000,"props":{}},{"id":"show-p04-a07-33-redis-queue","animation":"p04-a07-33-redis-queue","anchor":"p04-a07-33-redis-queue-start","offsetMs":0,"durationMs":73500,"props":{}},{"id":"show-p04-a08-11-token-bucket","animation":"p04-a08-11-token-bucket","anchor":"p04-a08-11-token-bucket-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p04-a09-12-picker-sql","animation":"p04-a09-12-picker-sql","anchor":"p04-a09-12-picker-sql-start","offsetMs":0,"durationMs":10000,"props":{}},{"id":"show-p04-a10-13-redis-keys","animation":"p04-a10-13-redis-keys","anchor":"p04-a10-13-redis-keys-start","offsetMs":0,"durationMs":8000,"props":{}},{"id":"show-p04-a11-39-picker-architecture","animation":"p04-a11-39-picker-architecture","anchor":"p04-a11-39-picker-architecture-start","offsetMs":0,"durationMs":31500,"props":{}},{"id":"show-p05-a01-14-validator-sql","animation":"p05-a01-14-validator-sql","anchor":"p05-a01-14-validator-sql-start","offsetMs":0,"durationMs":45000,"props":{}},{"id":"show-p05-a02-15-wilson-score","animation":"p05-a02-15-wilson-score","anchor":"p05-a02-15-wilson-score-start","offsetMs":0,"durationMs":36000,"props":{}},{"id":"show-p05-a03-44-independent-votes","animation":"p05-a03-44-independent-votes","anchor":"p05-a03-44-independent-votes-start","offsetMs":0,"durationMs":32000,"props":{}}]}
+    timeline={[{"id":"show-p01-a01-wb-demand","animation":"p01-a01-wb-demand","anchor":"p01-a01-wb-demand-start","offsetMs":0,"durationMs":9000,"props":{}},{"id":"show-p02-a01-tracker-api","animation":"p02-a01-tracker-api","anchor":"p02-a01-tracker-api-start","offsetMs":0,"durationMs":75900,"props":{}},{"id":"show-p03-a01-product-tables","animation":"p03-a01-product-tables","anchor":"p03-a01-product-tables-start","offsetMs":0,"durationMs":65000,"props":{}},{"id":"show-p03-a02-subscription-tables","animation":"p03-a02-subscription-tables","anchor":"p03-a02-subscription-tables-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p03-a03-subscription-join","animation":"p03-a03-subscription-join","anchor":"p03-a03-subscription-join-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p03-a04-subscription-index","animation":"p03-a04-subscription-index","anchor":"p03-a04-subscription-index-start","offsetMs":0,"durationMs":23000,"props":{}},{"id":"show-p04-a01-07-crawl-cost","animation":"p04-a01-07-crawl-cost","anchor":"p04-a01-07-crawl-cost-start","offsetMs":0,"durationMs":26000,"props":{}},{"id":"show-p04-a02-31-category-fetcher","animation":"p04-a02-31-category-fetcher","anchor":"p04-a02-31-category-fetcher-start","offsetMs":0,"durationMs":30000,"props":{}},{"id":"show-p04-a03-08-amazon-demand","animation":"p04-a03-08-amazon-demand","anchor":"p04-a03-08-amazon-demand-start","offsetMs":0,"durationMs":10500,"props":{}},{"id":"show-p04-a04-09-wb-orders","animation":"p04-a04-09-wb-orders","anchor":"p04-a04-09-wb-orders-start","offsetMs":0,"durationMs":11500,"props":{}},{"id":"show-p04-a05-10-check-tiers","animation":"p04-a05-10-check-tiers","anchor":"p04-a05-10-check-tiers-start","offsetMs":0,"durationMs":86000,"props":{}},{"id":"show-p04-a06-32-tier-changes","animation":"p04-a06-32-tier-changes","anchor":"p04-a06-32-tier-changes-start","offsetMs":0,"durationMs":53000,"props":{}},{"id":"show-p04-a07-33-redis-queue","animation":"p04-a07-33-redis-queue","anchor":"p04-a07-33-redis-queue-start","offsetMs":0,"durationMs":73500,"props":{}},{"id":"show-p04-a08-11-token-bucket","animation":"p04-a08-11-token-bucket","anchor":"p04-a08-11-token-bucket-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p04-a09-12-picker-sql","animation":"p04-a09-12-picker-sql","anchor":"p04-a09-12-picker-sql-start","offsetMs":0,"durationMs":10000,"props":{}},{"id":"show-p04-a10-13-redis-keys","animation":"p04-a10-13-redis-keys","anchor":"p04-a10-13-redis-keys-start","offsetMs":0,"durationMs":8000,"props":{}},{"id":"show-p04-a11-39-picker-architecture","animation":"p04-a11-39-picker-architecture","anchor":"p04-a11-39-picker-architecture-start","offsetMs":0,"durationMs":31500,"props":{}},{"id":"show-p05-a01-14-validator-sql","animation":"p05-a01-14-validator-sql","anchor":"p05-a01-14-validator-sql-start","offsetMs":0,"durationMs":45000,"props":{}},{"id":"show-p05-a02-15-wilson-score","animation":"p05-a02-15-wilson-score","anchor":"p05-a02-15-wilson-score-start","offsetMs":0,"durationMs":36000,"props":{}},{"id":"show-p05-a03-44-independent-votes","animation":"p05-a03-44-independent-votes","anchor":"p05-a03-44-independent-votes-start","offsetMs":0,"durationMs":32000,"props":{}},{"id":"show-p06-a01-16-transactional-outbox","animation":"p06-a01-16-transactional-outbox","anchor":"p06-a01-16-transactional-outbox-start","offsetMs":0,"durationMs":37000,"props":{}},{"id":"show-p06-a02-17-subscription-schema","animation":"p06-a02-17-subscription-schema","anchor":"p06-a02-17-subscription-schema-start","offsetMs":0,"durationMs":22000,"props":{}},{"id":"show-p06-a03-18-subscription-cte","animation":"p06-a03-18-subscription-cte","anchor":"p06-a03-18-subscription-cte-start","offsetMs":0,"durationMs":53000,"props":{}},{"id":"show-p06-a04-34-subscription-rearm","animation":"p06-a04-34-subscription-rearm","anchor":"p06-a04-34-subscription-rearm-start","offsetMs":0,"durationMs":23000,"props":{}},{"id":"show-p06-a05-19-duolingo-push","animation":"p06-a05-19-duolingo-push","anchor":"p06-a05-19-duolingo-push-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p07-a01-21-history-storage","animation":"p07-a01-21-history-storage","anchor":"p07-a01-21-history-storage-start","offsetMs":0,"durationMs":21000,"props":{}},{"id":"show-p07-a02-22-cassandra-episode","animation":"p07-a02-22-cassandra-episode","anchor":"p07-a02-22-cassandra-episode-start","offsetMs":0,"durationMs":8000,"props":{}}]}
   />
 );
 
@@ -5404,6 +5418,73 @@ export const GeneratedVideoCompositions: React.FC = () => (
           height={1440}
           fps={30}
           durationInFrames={960}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Deep-Dive-3">
+        <Composition
+          id="Video-014-price-tracker-p06-a01-16-transactional-outbox"
+          component={Animation468P06A0116TransactionalOutbox}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1110}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p06-a02-17-subscription-schema"
+          component={Animation469P06A0217SubscriptionSchema}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={660}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p06-a03-18-subscription-cte"
+          component={Animation470P06A0318SubscriptionCte}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1590}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p06-a04-34-subscription-rearm"
+          component={Animation471P06A0434SubscriptionRearm}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={690}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p06-a05-19-duolingo-push"
+          component={Animation472P06A0519DuolingoPush}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={570}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Deep-Dive-4">
+        <Composition
+          id="Video-014-price-tracker-p07-a01-21-history-storage"
+          component={Animation473P07A0121HistoryStorage}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={630}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p07-a02-22-cassandra-episode"
+          component={Animation474P07A0222CassandraEpisode}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={240}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
         />
       </Folder>

@@ -1,0 +1,14 @@
+{
+  "id": "p06-a01-16-transactional-outbox",
+  "part": 6,
+  "order": 1,
+  "title": "Transactional Outbox и price_events",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 37000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-3"
+}

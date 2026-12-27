@@ -1,0 +1,14 @@
+{
+  "id": "p06-a04-34-subscription-rearm",
+  "part": 6,
+  "order": 4,
+  "title": "Когда подписка снова переходит в armed",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 23000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-3"
+}

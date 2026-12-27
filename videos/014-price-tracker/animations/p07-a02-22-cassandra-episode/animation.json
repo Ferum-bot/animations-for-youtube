@@ -1,0 +1,14 @@
+{
+  "id": "p07-a02-22-cassandra-episode",
+  "part": 7,
+  "order": 2,
+  "title": "Выпуск про Cassandra и ScyllaDB",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 8000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-4"
+}
