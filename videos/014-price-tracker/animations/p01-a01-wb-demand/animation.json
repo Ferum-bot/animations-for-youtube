@@ -1,0 +1,13 @@
+{
+  "id": "p01-a01-wb-demand",
+  "part": 1,
+  "order": 1,
+  "title": "Wildberries — доля карточек с заказами",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 9000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

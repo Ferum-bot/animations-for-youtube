@@ -1,0 +1,13 @@
+{
+  "id": "p03-a04-subscription-index",
+  "part": 3,
+  "order": 4,
+  "title": "Частичный индекс subs_armed",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 23000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

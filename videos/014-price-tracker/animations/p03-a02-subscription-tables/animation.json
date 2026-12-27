@@ -1,0 +1,13 @@
+{
+  "id": "p03-a02-subscription-tables",
+  "part": 3,
+  "order": 2,
+  "title": "Подписки и адреса уведомлений",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 19000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

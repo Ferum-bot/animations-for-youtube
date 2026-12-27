@@ -1,0 +1,13 @@
+{
+  "id": "p03-a03-subscription-join",
+  "part": 3,
+  "order": 3,
+  "title": "Поиск подписок через JOIN",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 49000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}

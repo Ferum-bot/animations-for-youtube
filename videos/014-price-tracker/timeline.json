@@ -1,0 +1,50 @@
+[
+  {
+    "id": "show-p01-a01-wb-demand",
+    "animation": "p01-a01-wb-demand",
+    "anchor": "p01-a01-wb-demand-start",
+    "offsetMs": 0,
+    "durationMs": 9000,
+    "props": {}
+  },
+  {
+    "id": "show-p02-a01-tracker-api",
+    "animation": "p02-a01-tracker-api",
+    "anchor": "p02-a01-tracker-api-start",
+    "offsetMs": 0,
+    "durationMs": 75900,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a01-product-tables",
+    "animation": "p03-a01-product-tables",
+    "anchor": "p03-a01-product-tables-start",
+    "offsetMs": 0,
+    "durationMs": 65000,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a02-subscription-tables",
+    "animation": "p03-a02-subscription-tables",
+    "anchor": "p03-a02-subscription-tables-start",
+    "offsetMs": 0,
+    "durationMs": 19000,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a03-subscription-join",
+    "animation": "p03-a03-subscription-join",
+    "anchor": "p03-a03-subscription-join-start",
+    "offsetMs": 0,
+    "durationMs": 49000,
+    "props": {}
+  },
+  {
+    "id": "show-p03-a04-subscription-index",
+    "animation": "p03-a04-subscription-index",
+    "anchor": "p03-a04-subscription-index-start",
+    "offsetMs": 0,
+    "durationMs": 23000,
+    "props": {}
+  }
+]

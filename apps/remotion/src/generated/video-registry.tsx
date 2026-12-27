@@ -451,6 +451,12 @@ import Animation444P01A13BabbageTiktok from '../../../../videos/013-ai-factcheck
 import Animation445P01A14ShannonTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a14-shannon-tiktok/Composition';
 import Animation446P01A15LogicTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a15-logic-tiktok/Composition';
 import Animation447P01A16HistoryTiktok from '../../../../videos/013-ai-factcheck/tictok/p01-a16-history-tiktok/Composition';
+import Animation448P01A01WbDemand from '../../../../videos/014-price-tracker/animations/p01-a01-wb-demand/Composition';
+import Animation449P02A01TrackerApi from '../../../../videos/014-price-tracker/animations/p02-a01-tracker-api/Composition';
+import Animation450P03A01ProductTables from '../../../../videos/014-price-tracker/animations/p03-a01-product-tables/Composition';
+import Animation451P03A02SubscriptionTables from '../../../../videos/014-price-tracker/animations/p03-a02-subscription-tables/Composition';
+import Animation452P03A03SubscriptionJoin from '../../../../videos/014-price-tracker/animations/p03-a03-subscription-join/Composition';
+import Animation453P03A04SubscriptionIndex from '../../../../videos/014-price-tracker/animations/p03-a04-subscription-index/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -867,6 +873,24 @@ const V013AiFactcheckOverlay: React.FC = () => (
     audio={null}
     components={V013AiFactcheckComponents}
     timeline={[{"id":"show-p01-a02-riemann-hypothesis","animation":"p01-a02-riemann-hypothesis","anchor":"p01-a02-riemann-hypothesis-start","offsetMs":0,"durationMs":17800,"props":{}},{"id":"show-p01-a04-riemann-papers","animation":"p01-a04-riemann-papers","anchor":"p01-a04-riemann-papers-start","offsetMs":0,"durationMs":39333,"props":{}},{"id":"show-p01-a09-riemann-method","animation":"p01-a09-riemann-method","anchor":"p01-a09-riemann-method-start","offsetMs":0,"durationMs":91000,"props":{}},{"id":"show-p01-a16-lean-proof","animation":"p01-a16-lean-proof","anchor":"p01-a16-lean-proof-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p01-a19-lean-verification","animation":"p01-a19-lean-verification","anchor":"p01-a19-lean-verification-start","offsetMs":0,"durationMs":214300,"props":{}},{"id":"show-p02-a20-chinchilla","animation":"p02-a20-chinchilla","anchor":"p02-a20-chinchilla-start","offsetMs":0,"durationMs":75833,"props":{}},{"id":"show-p02-a24-cross-entropy","animation":"p02-a24-cross-entropy","anchor":"p02-a24-cross-entropy-start","offsetMs":0,"durationMs":72800,"props":{}},{"id":"show-p02-a27-shannon","animation":"p02-a27-shannon","anchor":"p02-a27-shannon-start","offsetMs":0,"durationMs":62733,"props":{}},{"id":"show-p02-a31-truthfulqa","animation":"p02-a31-truthfulqa","anchor":"p02-a31-truthfulqa-start","offsetMs":0,"durationMs":68733,"props":{}},{"id":"show-p02-a36-fine-tuning","animation":"p02-a36-fine-tuning","anchor":"p02-a36-fine-tuning-start","offsetMs":0,"durationMs":59000,"props":{}},{"id":"show-p03-a39-gigo","animation":"p03-a39-gigo","anchor":"p03-a39-gigo-start","offsetMs":0,"durationMs":68833,"props":{}},{"id":"show-p03-a44-ai-demos","animation":"p03-a44-ai-demos","anchor":"p03-a44-ai-demos-start","offsetMs":0,"durationMs":7233,"props":{}}]}
+  />
+);
+
+const V014PriceTrackerComponents: Record<string, TimelineComponent> = {
+  "p01-a01-wb-demand": Animation448P01A01WbDemand,
+  "p02-a01-tracker-api": Animation449P02A01TrackerApi,
+  "p03-a01-product-tables": Animation450P03A01ProductTables,
+  "p03-a02-subscription-tables": Animation451P03A02SubscriptionTables,
+  "p03-a03-subscription-join": Animation452P03A03SubscriptionJoin,
+  "p03-a04-subscription-index": Animation453P03A04SubscriptionIndex,
+};
+
+const V014PriceTrackerOverlay: React.FC = () => (
+  <TimelineOverlay
+    anchors={{"p01-a01-wb-demand-start":174500,"p02-a01-tracker-api-start":904000,"p03-a01-product-tables-start":1474000,"p03-a02-subscription-tables-start":1601000,"p03-a03-subscription-join-start":1623000,"p03-a04-subscription-index-start":1685000}}
+    audio={null}
+    components={V014PriceTrackerComponents}
+    timeline={[{"id":"show-p01-a01-wb-demand","animation":"p01-a01-wb-demand","anchor":"p01-a01-wb-demand-start","offsetMs":0,"durationMs":9000,"props":{}},{"id":"show-p02-a01-tracker-api","animation":"p02-a01-tracker-api","anchor":"p02-a01-tracker-api-start","offsetMs":0,"durationMs":75900,"props":{}},{"id":"show-p03-a01-product-tables","animation":"p03-a01-product-tables","anchor":"p03-a01-product-tables-start","offsetMs":0,"durationMs":65000,"props":{}},{"id":"show-p03-a02-subscription-tables","animation":"p03-a02-subscription-tables","anchor":"p03-a02-subscription-tables-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p03-a03-subscription-join","animation":"p03-a03-subscription-join","anchor":"p03-a03-subscription-join-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p03-a04-subscription-index","animation":"p03-a04-subscription-index","anchor":"p03-a04-subscription-index-start","offsetMs":0,"durationMs":23000,"props":{}}]}
   />
 );
 
@@ -5222,6 +5246,76 @@ export const GeneratedVideoCompositions: React.FC = () => (
         height={1440}
         fps={30}
         durationInFrames={43160}
+      />
+    </Folder>
+    <Folder name="V-014-price-tracker">
+      <Folder name="P-01">
+        <Composition
+          id="Video-014-price-tracker-p01-a01-wb-demand"
+          component={Animation448P01A01WbDemand}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={270}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-02">
+        <Composition
+          id="Video-014-price-tracker-p02-a01-tracker-api"
+          component={Animation449P02A01TrackerApi}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2277}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="P-03">
+        <Composition
+          id="Video-014-price-tracker-p03-a01-product-tables"
+          component={Animation450P03A01ProductTables}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1950}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p03-a02-subscription-tables"
+          component={Animation451P03A02SubscriptionTables}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={570}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p03-a03-subscription-join"
+          component={Animation452P03A03SubscriptionJoin}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1470}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p03-a04-subscription-index"
+          component={Animation453P03A04SubscriptionIndex}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={690}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Composition
+        id="Video-014-price-tracker-Overlay"
+        component={V014PriceTrackerOverlay}
+        width={2560}
+        height={1440}
+        fps={30}
+        durationInFrames={94439}
       />
     </Folder>
   </>

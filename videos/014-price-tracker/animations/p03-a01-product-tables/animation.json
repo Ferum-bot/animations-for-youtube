@@ -1,0 +1,13 @@
+{
+  "id": "p03-a01-product-tables",
+  "part": 3,
+  "order": 1,
+  "title": "Товары и цены — таблицы и разделение баз",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 65000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  }
+}
