@@ -1,0 +1,14 @@
+{
+  "id": "p04-a10-13-redis-keys",
+  "part": 4,
+  "order": 10,
+  "title": "Ключи очереди и бюджета Redis",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 8000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

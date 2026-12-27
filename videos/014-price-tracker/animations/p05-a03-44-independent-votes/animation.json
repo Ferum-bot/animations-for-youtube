@@ -1,0 +1,14 @@
+{
+  "id": "p05-a03-44-independent-votes",
+  "part": 5,
+  "order": 3,
+  "title": "Голосование независимых установок",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 32000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-2"
+}

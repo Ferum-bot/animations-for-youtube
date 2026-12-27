@@ -1,0 +1,14 @@
+{
+  "id": "p04-a03-08-amazon-demand",
+  "part": 4,
+  "order": 3,
+  "title": "Спрос на Amazon",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 10500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

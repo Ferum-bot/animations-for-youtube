@@ -46,5 +46,117 @@
     "offsetMs": 0,
     "durationMs": 23000,
     "props": {}
+  },
+  {
+    "id": "show-p04-a01-07-crawl-cost",
+    "animation": "p04-a01-07-crawl-cost",
+    "anchor": "p04-a01-07-crawl-cost-start",
+    "offsetMs": 0,
+    "durationMs": 26000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a02-31-category-fetcher",
+    "animation": "p04-a02-31-category-fetcher",
+    "anchor": "p04-a02-31-category-fetcher-start",
+    "offsetMs": 0,
+    "durationMs": 30000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a03-08-amazon-demand",
+    "animation": "p04-a03-08-amazon-demand",
+    "anchor": "p04-a03-08-amazon-demand-start",
+    "offsetMs": 0,
+    "durationMs": 10500,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a04-09-wb-orders",
+    "animation": "p04-a04-09-wb-orders",
+    "anchor": "p04-a04-09-wb-orders-start",
+    "offsetMs": 0,
+    "durationMs": 11500,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a05-10-check-tiers",
+    "animation": "p04-a05-10-check-tiers",
+    "anchor": "p04-a05-10-check-tiers-start",
+    "offsetMs": 0,
+    "durationMs": 86000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a06-32-tier-changes",
+    "animation": "p04-a06-32-tier-changes",
+    "anchor": "p04-a06-32-tier-changes-start",
+    "offsetMs": 0,
+    "durationMs": 53000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a07-33-redis-queue",
+    "animation": "p04-a07-33-redis-queue",
+    "anchor": "p04-a07-33-redis-queue-start",
+    "offsetMs": 0,
+    "durationMs": 73500,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a08-11-token-bucket",
+    "animation": "p04-a08-11-token-bucket",
+    "anchor": "p04-a08-11-token-bucket-start",
+    "offsetMs": 0,
+    "durationMs": 19000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a09-12-picker-sql",
+    "animation": "p04-a09-12-picker-sql",
+    "anchor": "p04-a09-12-picker-sql-start",
+    "offsetMs": 0,
+    "durationMs": 10000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a10-13-redis-keys",
+    "animation": "p04-a10-13-redis-keys",
+    "anchor": "p04-a10-13-redis-keys-start",
+    "offsetMs": 0,
+    "durationMs": 8000,
+    "props": {}
+  },
+  {
+    "id": "show-p04-a11-39-picker-architecture",
+    "animation": "p04-a11-39-picker-architecture",
+    "anchor": "p04-a11-39-picker-architecture-start",
+    "offsetMs": 0,
+    "durationMs": 31500,
+    "props": {}
+  },
+  {
+    "id": "show-p05-a01-14-validator-sql",
+    "animation": "p05-a01-14-validator-sql",
+    "anchor": "p05-a01-14-validator-sql-start",
+    "offsetMs": 0,
+    "durationMs": 45000,
+    "props": {}
+  },
+  {
+    "id": "show-p05-a02-15-wilson-score",
+    "animation": "p05-a02-15-wilson-score",
+    "anchor": "p05-a02-15-wilson-score-start",
+    "offsetMs": 0,
+    "durationMs": 36000,
+    "props": {}
+  },
+  {
+    "id": "show-p05-a03-44-independent-votes",
+    "animation": "p05-a03-44-independent-votes",
+    "anchor": "p05-a03-44-independent-votes-start",
+    "offsetMs": 0,
+    "durationMs": 32000,
+    "props": {}
   }
 ]

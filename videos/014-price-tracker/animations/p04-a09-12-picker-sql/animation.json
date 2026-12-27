@@ -1,0 +1,14 @@
+{
+  "id": "p04-a09-12-picker-sql",
+  "part": 4,
+  "order": 9,
+  "title": "Изменения таблиц товаров и цен",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 10000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

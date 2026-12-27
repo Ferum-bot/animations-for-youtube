@@ -1,0 +1,14 @@
+{
+  "id": "p04-a02-31-category-fetcher",
+  "part": 4,
+  "order": 2,
+  "title": "Проверка цен по категории",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 30000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

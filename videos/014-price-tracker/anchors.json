@@ -4,5 +4,19 @@
   "p03-a01-product-tables-start": 1474000,
   "p03-a02-subscription-tables-start": 1601000,
   "p03-a03-subscription-join-start": 1623000,
-  "p03-a04-subscription-index-start": 1685000
+  "p03-a04-subscription-index-start": 1685000,
+  "p04-a01-07-crawl-cost-start": 1750000,
+  "p04-a02-31-category-fetcher-start": 1814000,
+  "p04-a03-08-amazon-demand-start": 1860000,
+  "p04-a04-09-wb-orders-start": 1870500,
+  "p04-a05-10-check-tiers-start": 1932000,
+  "p04-a06-32-tier-changes-start": 2040000,
+  "p04-a07-33-redis-queue-start": 2094500,
+  "p04-a08-11-token-bucket-start": 2168000,
+  "p04-a09-12-picker-sql-start": 2187000,
+  "p04-a10-13-redis-keys-start": 2197000,
+  "p04-a11-39-picker-architecture-start": 2237000,
+  "p05-a01-14-validator-sql-start": 2313000,
+  "p05-a02-15-wilson-score-start": 2385000,
+  "p05-a03-44-independent-votes-start": 2447000
 }

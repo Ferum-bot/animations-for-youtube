@@ -1,5 +1,5 @@
 import React from 'react';
-import {CodeEditor, codeTheme, easing, editorLayout, progress, useSceneTime} from '@channel/motion-v2';
+import {CodeEditor, codeTheme, easing, editorLayout, mix, progress, useSceneTime} from '@channel/motion-v2';
 
 // Same editor and webcam clearance as the API insert.
 const scale = 1.22;
@@ -47,4 +47,13 @@ export function Worksheet({top, height, children}: React.PropsWithChildren<{top:
     <rect width={width} height={height} fill={codeTheme.surface} stroke={codeTheme.line} strokeWidth={3}/>
     {children}
   </g>;
+}
+
+// Keep the board covered while one listing closes and the next opens.
+export function SheetTransition({ms, at, from, to}: {
+  ms: number; at: number; from: number; to: number;
+}) {
+  if (ms < at - 240 || ms > at + 240) return null;
+  const height = mix(from, to, shift(ms, at - 240, 480));
+  return <Worksheet height={height} top={720 - height / 2}/>;
 }

@@ -1,0 +1,14 @@
+{
+  "id": "p04-a08-11-token-bucket",
+  "part": 4,
+  "order": 8,
+  "title": "Token Bucket",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 19000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

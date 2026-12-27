@@ -457,6 +457,20 @@ import Animation450P03A01ProductTables from '../../../../videos/014-price-tracke
 import Animation451P03A02SubscriptionTables from '../../../../videos/014-price-tracker/animations/p03-a02-subscription-tables/Composition';
 import Animation452P03A03SubscriptionJoin from '../../../../videos/014-price-tracker/animations/p03-a03-subscription-join/Composition';
 import Animation453P03A04SubscriptionIndex from '../../../../videos/014-price-tracker/animations/p03-a04-subscription-index/Composition';
+import Animation454P04A0107CrawlCost from '../../../../videos/014-price-tracker/animations/p04-a01-07-crawl-cost/Composition';
+import Animation455P04A0231CategoryFetcher from '../../../../videos/014-price-tracker/animations/p04-a02-31-category-fetcher/Composition';
+import Animation456P04A0308AmazonDemand from '../../../../videos/014-price-tracker/animations/p04-a03-08-amazon-demand/Composition';
+import Animation457P04A0409WbOrders from '../../../../videos/014-price-tracker/animations/p04-a04-09-wb-orders/Composition';
+import Animation458P04A0510CheckTiers from '../../../../videos/014-price-tracker/animations/p04-a05-10-check-tiers/Composition';
+import Animation459P04A0632TierChanges from '../../../../videos/014-price-tracker/animations/p04-a06-32-tier-changes/Composition';
+import Animation460P04A0733RedisQueue from '../../../../videos/014-price-tracker/animations/p04-a07-33-redis-queue/Composition';
+import Animation461P04A0811TokenBucket from '../../../../videos/014-price-tracker/animations/p04-a08-11-token-bucket/Composition';
+import Animation462P04A0912PickerSql from '../../../../videos/014-price-tracker/animations/p04-a09-12-picker-sql/Composition';
+import Animation463P04A1013RedisKeys from '../../../../videos/014-price-tracker/animations/p04-a10-13-redis-keys/Composition';
+import Animation464P04A1139PickerArchitecture from '../../../../videos/014-price-tracker/animations/p04-a11-39-picker-architecture/Composition';
+import Animation465P05A0114ValidatorSql from '../../../../videos/014-price-tracker/animations/p05-a01-14-validator-sql/Composition';
+import Animation466P05A0215WilsonScore from '../../../../videos/014-price-tracker/animations/p05-a02-15-wilson-score/Composition';
+import Animation467P05A0344IndependentVotes from '../../../../videos/014-price-tracker/animations/p05-a03-44-independent-votes/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -883,14 +897,28 @@ const V014PriceTrackerComponents: Record<string, TimelineComponent> = {
   "p03-a02-subscription-tables": Animation451P03A02SubscriptionTables,
   "p03-a03-subscription-join": Animation452P03A03SubscriptionJoin,
   "p03-a04-subscription-index": Animation453P03A04SubscriptionIndex,
+  "p04-a01-07-crawl-cost": Animation454P04A0107CrawlCost,
+  "p04-a02-31-category-fetcher": Animation455P04A0231CategoryFetcher,
+  "p04-a03-08-amazon-demand": Animation456P04A0308AmazonDemand,
+  "p04-a04-09-wb-orders": Animation457P04A0409WbOrders,
+  "p04-a05-10-check-tiers": Animation458P04A0510CheckTiers,
+  "p04-a06-32-tier-changes": Animation459P04A0632TierChanges,
+  "p04-a07-33-redis-queue": Animation460P04A0733RedisQueue,
+  "p04-a08-11-token-bucket": Animation461P04A0811TokenBucket,
+  "p04-a09-12-picker-sql": Animation462P04A0912PickerSql,
+  "p04-a10-13-redis-keys": Animation463P04A1013RedisKeys,
+  "p04-a11-39-picker-architecture": Animation464P04A1139PickerArchitecture,
+  "p05-a01-14-validator-sql": Animation465P05A0114ValidatorSql,
+  "p05-a02-15-wilson-score": Animation466P05A0215WilsonScore,
+  "p05-a03-44-independent-votes": Animation467P05A0344IndependentVotes,
 };
 
 const V014PriceTrackerOverlay: React.FC = () => (
   <TimelineOverlay
-    anchors={{"p01-a01-wb-demand-start":174500,"p02-a01-tracker-api-start":904000,"p03-a01-product-tables-start":1474000,"p03-a02-subscription-tables-start":1601000,"p03-a03-subscription-join-start":1623000,"p03-a04-subscription-index-start":1685000}}
+    anchors={{"p01-a01-wb-demand-start":174500,"p02-a01-tracker-api-start":904000,"p03-a01-product-tables-start":1474000,"p03-a02-subscription-tables-start":1601000,"p03-a03-subscription-join-start":1623000,"p03-a04-subscription-index-start":1685000,"p04-a01-07-crawl-cost-start":1750000,"p04-a02-31-category-fetcher-start":1814000,"p04-a03-08-amazon-demand-start":1860000,"p04-a04-09-wb-orders-start":1870500,"p04-a05-10-check-tiers-start":1932000,"p04-a06-32-tier-changes-start":2040000,"p04-a07-33-redis-queue-start":2094500,"p04-a08-11-token-bucket-start":2168000,"p04-a09-12-picker-sql-start":2187000,"p04-a10-13-redis-keys-start":2197000,"p04-a11-39-picker-architecture-start":2237000,"p05-a01-14-validator-sql-start":2313000,"p05-a02-15-wilson-score-start":2385000,"p05-a03-44-independent-votes-start":2447000}}
     audio={null}
     components={V014PriceTrackerComponents}
-    timeline={[{"id":"show-p01-a01-wb-demand","animation":"p01-a01-wb-demand","anchor":"p01-a01-wb-demand-start","offsetMs":0,"durationMs":9000,"props":{}},{"id":"show-p02-a01-tracker-api","animation":"p02-a01-tracker-api","anchor":"p02-a01-tracker-api-start","offsetMs":0,"durationMs":75900,"props":{}},{"id":"show-p03-a01-product-tables","animation":"p03-a01-product-tables","anchor":"p03-a01-product-tables-start","offsetMs":0,"durationMs":65000,"props":{}},{"id":"show-p03-a02-subscription-tables","animation":"p03-a02-subscription-tables","anchor":"p03-a02-subscription-tables-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p03-a03-subscription-join","animation":"p03-a03-subscription-join","anchor":"p03-a03-subscription-join-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p03-a04-subscription-index","animation":"p03-a04-subscription-index","anchor":"p03-a04-subscription-index-start","offsetMs":0,"durationMs":23000,"props":{}}]}
+    timeline={[{"id":"show-p01-a01-wb-demand","animation":"p01-a01-wb-demand","anchor":"p01-a01-wb-demand-start","offsetMs":0,"durationMs":9000,"props":{}},{"id":"show-p02-a01-tracker-api","animation":"p02-a01-tracker-api","anchor":"p02-a01-tracker-api-start","offsetMs":0,"durationMs":75900,"props":{}},{"id":"show-p03-a01-product-tables","animation":"p03-a01-product-tables","anchor":"p03-a01-product-tables-start","offsetMs":0,"durationMs":65000,"props":{}},{"id":"show-p03-a02-subscription-tables","animation":"p03-a02-subscription-tables","anchor":"p03-a02-subscription-tables-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p03-a03-subscription-join","animation":"p03-a03-subscription-join","anchor":"p03-a03-subscription-join-start","offsetMs":0,"durationMs":49000,"props":{}},{"id":"show-p03-a04-subscription-index","animation":"p03-a04-subscription-index","anchor":"p03-a04-subscription-index-start","offsetMs":0,"durationMs":23000,"props":{}},{"id":"show-p04-a01-07-crawl-cost","animation":"p04-a01-07-crawl-cost","anchor":"p04-a01-07-crawl-cost-start","offsetMs":0,"durationMs":26000,"props":{}},{"id":"show-p04-a02-31-category-fetcher","animation":"p04-a02-31-category-fetcher","anchor":"p04-a02-31-category-fetcher-start","offsetMs":0,"durationMs":30000,"props":{}},{"id":"show-p04-a03-08-amazon-demand","animation":"p04-a03-08-amazon-demand","anchor":"p04-a03-08-amazon-demand-start","offsetMs":0,"durationMs":10500,"props":{}},{"id":"show-p04-a04-09-wb-orders","animation":"p04-a04-09-wb-orders","anchor":"p04-a04-09-wb-orders-start","offsetMs":0,"durationMs":11500,"props":{}},{"id":"show-p04-a05-10-check-tiers","animation":"p04-a05-10-check-tiers","anchor":"p04-a05-10-check-tiers-start","offsetMs":0,"durationMs":86000,"props":{}},{"id":"show-p04-a06-32-tier-changes","animation":"p04-a06-32-tier-changes","anchor":"p04-a06-32-tier-changes-start","offsetMs":0,"durationMs":53000,"props":{}},{"id":"show-p04-a07-33-redis-queue","animation":"p04-a07-33-redis-queue","anchor":"p04-a07-33-redis-queue-start","offsetMs":0,"durationMs":73500,"props":{}},{"id":"show-p04-a08-11-token-bucket","animation":"p04-a08-11-token-bucket","anchor":"p04-a08-11-token-bucket-start","offsetMs":0,"durationMs":19000,"props":{}},{"id":"show-p04-a09-12-picker-sql","animation":"p04-a09-12-picker-sql","anchor":"p04-a09-12-picker-sql-start","offsetMs":0,"durationMs":10000,"props":{}},{"id":"show-p04-a10-13-redis-keys","animation":"p04-a10-13-redis-keys","anchor":"p04-a10-13-redis-keys-start","offsetMs":0,"durationMs":8000,"props":{}},{"id":"show-p04-a11-39-picker-architecture","animation":"p04-a11-39-picker-architecture","anchor":"p04-a11-39-picker-architecture-start","offsetMs":0,"durationMs":31500,"props":{}},{"id":"show-p05-a01-14-validator-sql","animation":"p05-a01-14-validator-sql","anchor":"p05-a01-14-validator-sql-start","offsetMs":0,"durationMs":45000,"props":{}},{"id":"show-p05-a02-15-wilson-score","animation":"p05-a02-15-wilson-score","anchor":"p05-a02-15-wilson-score-start","offsetMs":0,"durationMs":36000,"props":{}},{"id":"show-p05-a03-44-independent-votes","animation":"p05-a03-44-independent-votes","anchor":"p05-a03-44-independent-votes-start","offsetMs":0,"durationMs":32000,"props":{}}]}
   />
 );
 
@@ -5249,6 +5277,136 @@ export const GeneratedVideoCompositions: React.FC = () => (
       />
     </Folder>
     <Folder name="V-014-price-tracker">
+      <Folder name="Deep-Dive-1">
+        <Composition
+          id="Video-014-price-tracker-p04-a01-07-crawl-cost"
+          component={Animation454P04A0107CrawlCost}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={780}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a02-31-category-fetcher"
+          component={Animation455P04A0231CategoryFetcher}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={900}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a03-08-amazon-demand"
+          component={Animation456P04A0308AmazonDemand}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={315}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a04-09-wb-orders"
+          component={Animation457P04A0409WbOrders}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={345}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a05-10-check-tiers"
+          component={Animation458P04A0510CheckTiers}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2580}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a06-32-tier-changes"
+          component={Animation459P04A0632TierChanges}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1590}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a07-33-redis-queue"
+          component={Animation460P04A0733RedisQueue}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={2205}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a08-11-token-bucket"
+          component={Animation461P04A0811TokenBucket}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={570}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a09-12-picker-sql"
+          component={Animation462P04A0912PickerSql}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={300}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a10-13-redis-keys"
+          component={Animation463P04A1013RedisKeys}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={240}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p04-a11-39-picker-architecture"
+          component={Animation464P04A1139PickerArchitecture}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={945}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Deep-Dive-2">
+        <Composition
+          id="Video-014-price-tracker-p05-a01-14-validator-sql"
+          component={Animation465P05A0114ValidatorSql}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1350}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p05-a02-15-wilson-score"
+          component={Animation466P05A0215WilsonScore}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={1080}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p05-a03-44-independent-votes"
+          component={Animation467P05A0344IndependentVotes}
+          width={2560}
+          height={1440}
+          fps={30}
+          durationInFrames={960}
+          defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
       <Folder name="P-01">
         <Composition
           id="Video-014-price-tracker-p01-a01-wb-demand"

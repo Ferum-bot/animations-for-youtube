@@ -1,0 +1,14 @@
+{
+  "id": "p04-a06-32-tier-changes",
+  "part": 4,
+  "order": 6,
+  "title": "Как товар меняет уровень",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 53000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

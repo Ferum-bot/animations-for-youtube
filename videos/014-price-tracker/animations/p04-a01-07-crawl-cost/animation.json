@@ -1,0 +1,14 @@
+{
+  "id": "p04-a01-07-crawl-cost",
+  "part": 4,
+  "order": 1,
+  "title": "Стоимость ежедневного обхода",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 26000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

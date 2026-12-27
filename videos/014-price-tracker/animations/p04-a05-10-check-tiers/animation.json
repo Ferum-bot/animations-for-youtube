@@ -1,0 +1,14 @@
+{
+  "id": "p04-a05-10-check-tiers",
+  "part": 4,
+  "order": 5,
+  "title": "Уровни проверок A–D",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 86000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

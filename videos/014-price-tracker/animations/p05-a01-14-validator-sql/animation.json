@@ -1,0 +1,14 @@
+{
+  "id": "p05-a01-14-validator-sql",
+  "part": 5,
+  "order": 1,
+  "title": "Таблицы Observation Validator",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 45000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-2"
+}

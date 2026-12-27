@@ -1,0 +1,14 @@
+{
+  "id": "p04-a11-39-picker-architecture",
+  "part": 4,
+  "order": 11,
+  "title": "Архитектура после Deep Dive 1",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 31500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

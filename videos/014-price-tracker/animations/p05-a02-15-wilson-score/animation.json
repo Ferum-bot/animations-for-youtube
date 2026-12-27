@@ -1,0 +1,14 @@
+{
+  "id": "p05-a02-15-wilson-score",
+  "part": 5,
+  "order": 2,
+  "title": "Репутация установки и нижняя граница Уилсона",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 36000,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-2"
+}

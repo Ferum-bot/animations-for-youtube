@@ -1,0 +1,14 @@
+{
+  "id": "p04-a04-09-wb-orders",
+  "part": 4,
+  "order": 4,
+  "title": "Заказы в 500 нишах Wildberries",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 11500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}

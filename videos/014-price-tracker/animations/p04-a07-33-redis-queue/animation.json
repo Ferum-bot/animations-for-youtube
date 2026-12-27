@@ -1,0 +1,14 @@
+{
+  "id": "p04-a07-33-redis-queue",
+  "part": 4,
+  "order": 7,
+  "title": "Выборка по сроку и аренда в Redis",
+  "kind": "2d",
+  "designSystem": "v2",
+  "durationMs": 73500,
+  "defaultProps": {
+    "previewBackground": "photo",
+    "withAudio": true
+  },
+  "studioFolder": "Deep-Dive-1"
+}
