@@ -1,0 +1,12 @@
+{
+  "id": "p01-a15-duplicate-mail",
+  "part": 1,
+  "order": 15,
+  "title": "Откуда взялось второе письмо?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 37033,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

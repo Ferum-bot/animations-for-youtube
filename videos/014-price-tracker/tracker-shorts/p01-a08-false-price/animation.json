@@ -1,0 +1,12 @@
+{
+  "id": "p01-a08-false-price",
+  "part": 1,
+  "order": 8,
+  "title": "Можно ли подделать цену в трекере?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 32567,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

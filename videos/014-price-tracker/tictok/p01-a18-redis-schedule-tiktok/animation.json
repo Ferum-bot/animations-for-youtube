@@ -1,0 +1,12 @@
+{
+  "id": "p01-a18-redis-schedule-tiktok",
+  "part": 1,
+  "order": 18,
+  "title": "Как устроена очередь задач в Redis?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 41366,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

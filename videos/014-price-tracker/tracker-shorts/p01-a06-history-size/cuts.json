@@ -1,0 +1,32 @@
+[
+  {
+    "timelineMs": 2907467,
+    "cameraMs": 2949667,
+    "lengthMs": 6500
+  },
+  {
+    "timelineMs": 592667,
+    "cameraMs": 515933,
+    "lengthMs": 2033
+  },
+  {
+    "timelineMs": 597333,
+    "cameraMs": 520600,
+    "lengthMs": 1267
+  },
+  {
+    "timelineMs": 602133,
+    "cameraMs": 525400,
+    "lengthMs": 9433
+  },
+  {
+    "timelineMs": 616167,
+    "cameraMs": 539433,
+    "lengthMs": 2200
+  },
+  {
+    "timelineMs": 620733,
+    "cameraMs": 544000,
+    "lengthMs": 8067
+  }
+]

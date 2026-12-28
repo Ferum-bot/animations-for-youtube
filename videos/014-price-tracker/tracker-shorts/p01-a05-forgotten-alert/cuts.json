@@ -1,0 +1,22 @@
+[
+  {
+    "timelineMs": 2019633,
+    "cameraMs": 2029900,
+    "lengthMs": 2000
+  },
+  {
+    "timelineMs": 2022633,
+    "cameraMs": 2032900,
+    "lengthMs": 1500
+  },
+  {
+    "timelineMs": 2025100,
+    "cameraMs": 2035367,
+    "lengthMs": 7233
+  },
+  {
+    "timelineMs": 2034333,
+    "cameraMs": 2044600,
+    "lengthMs": 4667
+  }
+]

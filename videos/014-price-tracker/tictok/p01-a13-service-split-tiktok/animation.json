@@ -1,0 +1,12 @@
+{
+  "id": "p01-a13-service-split-tiktok",
+  "part": 1,
+  "order": 13,
+  "title": "Когда пора разделить сервис на два?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 39267,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

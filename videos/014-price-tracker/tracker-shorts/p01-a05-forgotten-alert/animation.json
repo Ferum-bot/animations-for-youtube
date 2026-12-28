@@ -1,0 +1,12 @@
+{
+  "id": "p01-a05-forgotten-alert",
+  "part": 1,
+  "order": 5,
+  "title": "Забыли про подписку? Сервис тратит ≈ $20 в год",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 19400,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

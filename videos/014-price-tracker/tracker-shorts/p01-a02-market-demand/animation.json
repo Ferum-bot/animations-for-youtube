@@ -1,0 +1,12 @@
+{
+  "id": "p01-a02-market-demand",
+  "part": 1,
+  "order": 2,
+  "title": "Заказы лишь у 1% карточек Wildberries?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 25100,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

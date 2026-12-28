@@ -1,0 +1,12 @@
+{
+  "id": "p01-a10-price-tracker-tiktok",
+  "part": 1,
+  "order": 10,
+  "title": "Как работает трекер цен?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 40934,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

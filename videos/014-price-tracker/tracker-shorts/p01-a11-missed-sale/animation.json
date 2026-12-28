@@ -1,0 +1,12 @@
+{
+  "id": "p01-a11-missed-sale",
+  "part": 1,
+  "order": 11,
+  "title": "Почему трекер пропустил скидку?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 31167,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p01-a09-crawl-cost-tiktok",
+  "part": 1,
+  "order": 9,
+  "title": "Сколько стоит проверить цены 500 млн товаров?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 28567,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}

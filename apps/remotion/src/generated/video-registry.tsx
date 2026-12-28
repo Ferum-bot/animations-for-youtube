@@ -478,6 +478,42 @@ import Animation471P06A0434SubscriptionRearm from '../../../../videos/014-price-
 import Animation472P06A0519DuolingoPush from '../../../../videos/014-price-tracker/animations/p06-a05-19-duolingo-push/Composition';
 import Animation473P07A0121HistoryStorage from '../../../../videos/014-price-tracker/animations/p07-a01-21-history-storage/Composition';
 import Animation474P07A0222CassandraEpisode from '../../../../videos/014-price-tracker/animations/p07-a02-22-cassandra-episode/Composition';
+import Animation475P01A01RequestBudgetTiktok from '../../../../videos/014-price-tracker/tictok/p01-a01-request-budget-tiktok/Composition';
+import Animation476P01A02MarketDemandTiktok from '../../../../videos/014-price-tracker/tictok/p01-a02-market-demand-tiktok/Composition';
+import Animation477P01A03AiArchitectureTiktok from '../../../../videos/014-price-tracker/tictok/p01-a03-ai-architecture-tiktok/Composition';
+import Animation478P01A04DuolingoPushTiktok from '../../../../videos/014-price-tracker/tictok/p01-a04-duolingo-push-tiktok/Composition';
+import Animation479P01A05ForgottenAlertTiktok from '../../../../videos/014-price-tracker/tictok/p01-a05-forgotten-alert-tiktok/Composition';
+import Animation480P01A06HistorySizeTiktok from '../../../../videos/014-price-tracker/tictok/p01-a06-history-size-tiktok/Composition';
+import Animation481P01A07PersonalPriceTiktok from '../../../../videos/014-price-tracker/tictok/p01-a07-personal-price-tiktok/Composition';
+import Animation482P01A08FalsePriceTiktok from '../../../../videos/014-price-tracker/tictok/p01-a08-false-price-tiktok/Composition';
+import Animation483P01A09CrawlCostTiktok from '../../../../videos/014-price-tracker/tictok/p01-a09-crawl-cost-tiktok/Composition';
+import Animation484P01A10PriceTrackerTiktok from '../../../../videos/014-price-tracker/tictok/p01-a10-price-tracker-tiktok/Composition';
+import Animation485P01A11MissedSaleTiktok from '../../../../videos/014-price-tracker/tictok/p01-a11-missed-sale-tiktok/Composition';
+import Animation486P01A12SubscriptionJoinTiktok from '../../../../videos/014-price-tracker/tictok/p01-a12-subscription-join-tiktok/Composition';
+import Animation487P01A13ServiceSplitTiktok from '../../../../videos/014-price-tracker/tictok/p01-a13-service-split-tiktok/Composition';
+import Animation488P01A14WilsonScoreTiktok from '../../../../videos/014-price-tracker/tictok/p01-a14-wilson-score-tiktok/Composition';
+import Animation489P01A15DuplicateMailTiktok from '../../../../videos/014-price-tracker/tictok/p01-a15-duplicate-mail-tiktok/Composition';
+import Animation490P01A16CassandraTiktok from '../../../../videos/014-price-tracker/tictok/p01-a16-cassandra-tiktok/Composition';
+import Animation491P01A17DataOwnerTiktok from '../../../../videos/014-price-tracker/tictok/p01-a17-data-owner-tiktok/Composition';
+import Animation492P01A18RedisScheduleTiktok from '../../../../videos/014-price-tracker/tictok/p01-a18-redis-schedule-tiktok/Composition';
+import Animation493P01A01RequestBudget from '../../../../videos/014-price-tracker/tracker-shorts/p01-a01-request-budget/Composition';
+import Animation494P01A02MarketDemand from '../../../../videos/014-price-tracker/tracker-shorts/p01-a02-market-demand/Composition';
+import Animation495P01A03AiArchitecture from '../../../../videos/014-price-tracker/tracker-shorts/p01-a03-ai-architecture/Composition';
+import Animation496P01A04DuolingoPush from '../../../../videos/014-price-tracker/tracker-shorts/p01-a04-duolingo-push/Composition';
+import Animation497P01A05ForgottenAlert from '../../../../videos/014-price-tracker/tracker-shorts/p01-a05-forgotten-alert/Composition';
+import Animation498P01A06HistorySize from '../../../../videos/014-price-tracker/tracker-shorts/p01-a06-history-size/Composition';
+import Animation499P01A07PersonalPrice from '../../../../videos/014-price-tracker/tracker-shorts/p01-a07-personal-price/Composition';
+import Animation500P01A08FalsePrice from '../../../../videos/014-price-tracker/tracker-shorts/p01-a08-false-price/Composition';
+import Animation501P01A09CrawlCost from '../../../../videos/014-price-tracker/tracker-shorts/p01-a09-crawl-cost/Composition';
+import Animation502P01A10PriceTracker from '../../../../videos/014-price-tracker/tracker-shorts/p01-a10-price-tracker/Composition';
+import Animation503P01A11MissedSale from '../../../../videos/014-price-tracker/tracker-shorts/p01-a11-missed-sale/Composition';
+import Animation504P01A12SubscriptionJoin from '../../../../videos/014-price-tracker/tracker-shorts/p01-a12-subscription-join/Composition';
+import Animation505P01A13ServiceSplit from '../../../../videos/014-price-tracker/tracker-shorts/p01-a13-service-split/Composition';
+import Animation506P01A14WilsonScore from '../../../../videos/014-price-tracker/tracker-shorts/p01-a14-wilson-score/Composition';
+import Animation507P01A15DuplicateMail from '../../../../videos/014-price-tracker/tracker-shorts/p01-a15-duplicate-mail/Composition';
+import Animation508P01A16Cassandra from '../../../../videos/014-price-tracker/tracker-shorts/p01-a16-cassandra/Composition';
+import Animation509P01A17DataOwner from '../../../../videos/014-price-tracker/tracker-shorts/p01-a17-data-owner/Composition';
+import Animation510P01A18RedisSchedule from '../../../../videos/014-price-tracker/tracker-shorts/p01-a18-redis-schedule/Composition';
 
 const V000DemoMicroservicesComponents: Record<string, TimelineComponent> = {
   "p01-a01-request-flow": Animation0P01A01RequestFlow,
@@ -5546,6 +5582,334 @@ export const GeneratedVideoCompositions: React.FC = () => (
           fps={30}
           durationInFrames={690}
           defaultProps={{"previewBackground":"photo","withAudio":true}}
+        />
+      </Folder>
+      <Folder name="Shorts">
+        <Composition
+          id="Video-014-price-tracker-p01-a01-request-budget"
+          component={Animation493P01A01RequestBudget}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={916}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a02-market-demand"
+          component={Animation494P01A02MarketDemand}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={753}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a03-ai-architecture"
+          component={Animation495P01A03AiArchitecture}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1104}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a04-duolingo-push"
+          component={Animation496P01A04DuolingoPush}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1073}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a05-forgotten-alert"
+          component={Animation497P01A05ForgottenAlert}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={582}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a06-history-size"
+          component={Animation498P01A06HistorySize}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1005}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a07-personal-price"
+          component={Animation499P01A07PersonalPrice}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={652}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a08-false-price"
+          component={Animation500P01A08FalsePrice}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={977}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a09-crawl-cost"
+          component={Animation501P01A09CrawlCost}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={857}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a10-price-tracker"
+          component={Animation502P01A10PriceTracker}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1228}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a11-missed-sale"
+          component={Animation503P01A11MissedSale}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={935}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a12-subscription-join"
+          component={Animation504P01A12SubscriptionJoin}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={946}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a13-service-split"
+          component={Animation505P01A13ServiceSplit}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1178}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a14-wilson-score"
+          component={Animation506P01A14WilsonScore}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={825}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a15-duplicate-mail"
+          component={Animation507P01A15DuplicateMail}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1111}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a16-cassandra"
+          component={Animation508P01A16Cassandra}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1007}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a17-data-owner"
+          component={Animation509P01A17DataOwner}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={925}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a18-redis-schedule"
+          component={Animation510P01A18RedisSchedule}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1241}
+          defaultProps={{}}
+        />
+      </Folder>
+      <Folder name="TikTok">
+        <Composition
+          id="Video-014-price-tracker-p01-a01-request-budget-tiktok"
+          component={Animation475P01A01RequestBudgetTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={916}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a02-market-demand-tiktok"
+          component={Animation476P01A02MarketDemandTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={753}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a03-ai-architecture-tiktok"
+          component={Animation477P01A03AiArchitectureTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1104}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a04-duolingo-push-tiktok"
+          component={Animation478P01A04DuolingoPushTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1073}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a05-forgotten-alert-tiktok"
+          component={Animation479P01A05ForgottenAlertTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={582}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a06-history-size-tiktok"
+          component={Animation480P01A06HistorySizeTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1005}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a07-personal-price-tiktok"
+          component={Animation481P01A07PersonalPriceTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={652}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a08-false-price-tiktok"
+          component={Animation482P01A08FalsePriceTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={977}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a09-crawl-cost-tiktok"
+          component={Animation483P01A09CrawlCostTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={857}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a10-price-tracker-tiktok"
+          component={Animation484P01A10PriceTrackerTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1228}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a11-missed-sale-tiktok"
+          component={Animation485P01A11MissedSaleTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={935}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a12-subscription-join-tiktok"
+          component={Animation486P01A12SubscriptionJoinTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={946}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a13-service-split-tiktok"
+          component={Animation487P01A13ServiceSplitTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1178}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a14-wilson-score-tiktok"
+          component={Animation488P01A14WilsonScoreTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={825}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a15-duplicate-mail-tiktok"
+          component={Animation489P01A15DuplicateMailTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1111}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a16-cassandra-tiktok"
+          component={Animation490P01A16CassandraTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1007}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a17-data-owner-tiktok"
+          component={Animation491P01A17DataOwnerTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={925}
+          defaultProps={{}}
+        />
+        <Composition
+          id="Video-014-price-tracker-p01-a18-redis-schedule-tiktok"
+          component={Animation492P01A18RedisScheduleTiktok}
+          width={1440}
+          height={2560}
+          fps={30}
+          durationInFrames={1241}
+          defaultProps={{}}
         />
       </Folder>
       <Composition

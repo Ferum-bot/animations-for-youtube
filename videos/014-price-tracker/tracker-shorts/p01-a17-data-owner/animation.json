@@ -1,0 +1,12 @@
+{
+  "id": "p01-a17-data-owner",
+  "part": 1,
+  "order": 17,
+  "title": "Кто владеет данными в микросервисах?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 30833,
+  "defaultProps": {},
+  "studioFolder": "Shorts"
+}

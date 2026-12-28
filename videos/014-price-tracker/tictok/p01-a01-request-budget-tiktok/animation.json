@@ -1,0 +1,12 @@
+{
+  "id": "p01-a01-request-budget-tiktok",
+  "part": 1,
+  "order": 1,
+  "title": "Как сократить 24 млрд запросов до 610 млн?",
+  "kind": "2d",
+  "designSystem": "v2",
+  "shortHeight": 2560,
+  "durationMs": 30534,
+  "defaultProps": {},
+  "studioFolder": "TikTok"
+}
